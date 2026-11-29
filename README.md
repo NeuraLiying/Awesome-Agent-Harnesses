@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 229 papers · 69 production harnesses / essays / talks · last updated 2026-11-30**
+**Total: 229 papers · 71 production harnesses / essays / talks · last updated 2026-11-30**
 
 ## What is an agent harness?
 
@@ -29,7 +29,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 | Harness component | Where |
 |---|---|
-| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-25) |
+| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-27) |
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
 | The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
@@ -43,7 +43,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## Table of Contents
 
-- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-25)
+- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-27)
 - [2. Influential Essays, Blogs & Talks](#2-influential-essays-blogs--talks-44)
 - [3. Surveys & Position Papers](#3-surveys--position-papers-13)
 - [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
@@ -61,7 +61,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ---
 
-## 1. Production Harnesses, SDKs & Frameworks (25)
+## 1. Production Harnesses, SDKs & Frameworks (27)
 
 *These shipped products ARE agent harnesses — the artifact the rest of this list studies. Ordered by year.*
 
@@ -88,6 +88,8 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | FrontierAgent — Apodex agent runtime, TUI & evaluation suite | [repo](https://github.com/ApodexAI/FrontierAgent) | 2026 | ApodexAI (apodex.ai) | Open-source agent runtime, native terminal TUI, and evaluation suite with stateful ReAct and Agent Team modes. Apache-2.0, ~5.5k stars. |
 | fx — tiny, open, embeddable, native coding agent in Zig | [repo](https://github.com/vercel-labs/fx) | 2026 | Vercel (vercel-labs) | Tiny open-source coding-agent CLI written in Zig: a model-agnostic, Unix-like native binary. Apache-2.0, ~4.1k stars. |
 | grok-build — xAI's terminal coding agent harness & TUI | [repo](https://github.com/xai-org/grok-build) | 2026 | xAI | xAI/SpaceXAI's production terminal coding-agent harness: fullscreen, mouse-interactive, extensible Rust TUI. Apache-2.0, ~27.9k stars. |
+| OMK — open-source multi-agent coding CLI for the terminal | [repo](https://github.com/dmae97/omk) | 2026 | dmae97 (Geunbin Yu) | Open-source multi-agent coding CLI for the terminal, written in TypeScript: switch models mid-session, with test-passing stop conditions enforced by the harness. MIT, ~153 stars. |
+| Orbi — self-hostable GitHub delivery harness | [repo](https://github.com/orbi-build/orbi) · [site](https://orbi.build/) | 2026 | orbi-build | Self-hostable GitHub delivery harness with separate implementation and review sessions, fixes, tests, CI-gated merge, and separately requested release tasks. AGPL-3.0 / source-available, ~260 stars. |
 | Orkas | [repo](https://github.com/Orkas-AI/Orkas) | 2026 | Orkas-AI | Open-source, local-first desktop AI team; Commander coordinates specialists, tools, project context, memory and skills for code and other deliverables. Supports configured providers and local coding agents; managed models are available in the packaged app. MIT, ~8.1k stars. |
 | qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for teams: a headless core running pluggable agent loops across Slack and web. MIT, ~16k stars. |
 | Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
@@ -324,7 +326,7 @@ This repository already files arXiv documents whose titles or venues say “Tech
 
 ### Production / vendor documentation (1)
 
-*Same columns as [§1](#1-production-harnesses-sdks--frameworks-25). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
+*Same columns as [§1](#1-production-harnesses-sdks--frameworks-27). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
 
 | Name | URL | Year | Org | What it is |
 |------|-----|------|-----|------------|
