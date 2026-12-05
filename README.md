@@ -33,7 +33,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
 | The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
-| The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-33) |
+| The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-34) |
 | Recursive self-improvement (agent, harness, or target system) | [§8](#8-harness-for-rsi) |
 | Memory & context management | [§9](#9-memory-augmented-agents-19) |
 | Multi-agent orchestration | [§10](#10-multi-agent-systems-15) |
@@ -211,7 +211,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | The Bitter Lesson of Tool Calling | [2608.06370](https://arxiv.org/abs/2608.06370) | / | 2026 | arXiv (preprint) | tool-calling interface, agent-computer interface, empirical study, BFCL v4 |
 | ToolSearcher: Optimizing Tool Selection at Scale via Reinforcement Learning | [2609.30906](https://arxiv.org/abs/2609.30906) | [GitHub](https://github.com/zhenlongDai/ToolSearcher) | 2026 | NeurIPS 2026 | tool selection, agentic RL, search loop, harness-aware training |
 
-## 6. The Agent Harness & Scaffold (33)
+## 6. The Agent Harness & Scaffold (34)
 
 *Papers where the harness itself — the agent-computer interface, scaffold, runtime, or context architecture — is the contribution. The conceptual core of this list.*
 
@@ -242,6 +242,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Harness Learning Enables Generalizable Test-Time Adaptation | [2609.35738](https://arxiv.org/abs/2609.35738) | / | 2026 | arXiv (preprint) | harness learning, test-time adaptation, meta-learning over executable programs, reinforcement learning for agent scaffolds |
 | Harness-Zero: Harness Distillation via Agent-as-Harness | [2609.24974](https://arxiv.org/abs/2609.24974) | [GitHub](https://github.com/metaevo-ai/harness-zero) | 2026 | arXiv (preprint) | harness-aware training, harness distillation, agent-as-harness, agent-computer interface |
 | Learning from Research: Toward Lifelong Agent Harness Evolution | [2609.40169](https://arxiv.org/abs/2609.40169) | [GitHub](https://github.com/UCSB-NLP-Chang/ScholarEvolve) | 2026 | arXiv (preprint) | harness evolution, automated agent design, lifelong adaptation, agent scaffold |
+| LEASH: Stay Safe in Agentic Robotics | [2611.14115](https://arxiv.org/abs/2611.14115) | [GitHub](https://github.com/zhuqinfeng1999/LEASH) | 2026 | arXiv (preprint) | robot agent harness, pre-execution safety gates, least-privilege leases, embodied safety benchmark |
 | Loop Engineering: Building Blocks, Adoption, and Impact | [2608.21884](https://arxiv.org/abs/2608.21884) | / | 2026 | arXiv (preprint) | loop engineering, harness engineering, autonomous agent loops, empirical mining study |
 | MESH-Harness: Self-Improving Agent Harnesses via Bandit-Guided Compositional Evolution | [2610.05300](https://arxiv.org/abs/2610.05300) | / | 2026 | arXiv (preprint) | agent harness optimization, compositional evolution, LinUCB bandits, evaluation-budget-constrained search |
 | Mixture of Self-Improving Branches For Agent Harness Optimization | [2609.37834](https://arxiv.org/abs/2609.37834) | / | 2026 | arXiv (preprint) | harness optimization, recursive self-improvement, branch-and-router, agentic coding |
