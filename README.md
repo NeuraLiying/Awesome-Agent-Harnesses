@@ -95,6 +95,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for teams: a headless core running pluggable agent loops across Slack and web. MIT, ~16k stars. |
 | Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
 | ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). Apache-2.0, ~9k stars. |
+| YPipe — local-first neuro-symbolic agent harness & MCP client | [site](https://ypipe.com/) · [releases](https://github.com/iunera/ypipe) | 2026 | iunera | Local-first neuro-symbolic agent harness and MCP client for compact on-premise models (`800M–32B` via Ollama, llama.cpp, vLLM) with deterministic multi-step MCP tool chaining (`ypipe Manifold Engine`), bundled MCP runtimes, and scoped RAG (`KnowledgePipe Context`). Free Community Edition + Enterprise. |
 
 ## 2. Influential Essays, Blogs & Talks (44)
 
