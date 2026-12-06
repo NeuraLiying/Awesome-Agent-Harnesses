@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 229 papers · 72 production harnesses / essays / talks · last updated 2026-11-30**
+**Total: 229 papers · 73 production harnesses / essays / talks · last updated 2026-11-30**
 
 ## What is an agent harness?
 
@@ -29,7 +29,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 | Harness component | Where |
 |---|---|
-| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-28) |
+| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-29) |
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
 | The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
@@ -43,7 +43,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## Table of Contents
 
-- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-28)
+- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-29)
 - [2. Influential Essays, Blogs & Talks](#2-influential-essays-blogs--talks-44)
 - [3. Surveys & Position Papers](#3-surveys--position-papers-13)
 - [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
@@ -61,7 +61,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ---
 
-## 1. Production Harnesses, SDKs & Frameworks (28)
+## 1. Production Harnesses, SDKs & Frameworks (29)
 
 *These shipped products ARE agent harnesses — the artifact the rest of this list studies. Ordered by year.*
 
@@ -95,6 +95,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for teams: a headless core running pluggable agent loops across Slack and web. MIT, ~16k stars. |
 | Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
 | ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). Apache-2.0, ~9k stars. |
+| TriCall Harness | [repo](https://github.com/jnukylinliu/tricall-harness) | 2026 | jnukylinliu | Early-alpha MIT-licensed Python agent harness separating LLM planning, Python-controlled execution, evidence evaluation, and grounded answering. Includes Retail/Excel examples and JSON execution tracing. |
 
 ## 2. Influential Essays, Blogs & Talks (44)
 
@@ -328,7 +329,7 @@ This repository already files arXiv documents whose titles or venues say “Tech
 
 ### Production / vendor documentation (1)
 
-*Same columns as [§1](#1-production-harnesses-sdks--frameworks-28). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
+*Same columns as [§1](#1-production-harnesses-sdks--frameworks-29). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
 
 | Name | URL | Year | Org | What it is |
 |------|-----|------|-----|------------|
