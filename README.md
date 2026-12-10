@@ -31,12 +31,12 @@ The agent loop is therefore a *component* of the harness — its core execution 
 |---|---|
 | Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-28) |
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
-| The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
+| The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-11) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
 | The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-34) |
 | Recursive self-improvement (agent, harness, or target system) | [§8](#8-harness-for-rsi) |
 | Memory & context management | [§9](#9-memory-augmented-agents-19) |
-| Multi-agent orchestration | [§10](#10-multi-agent-systems-15) |
+| Multi-agent orchestration | [§10](#10-multi-agent-systems-16) |
 | Domain harnesses (code/SWE, web/GUI) | [§11](#11-code--swe-agents-15) · [§12](#12-web-gui--computer-use-agents-23) |
 | Evaluation & stress-testing | [§13](#13-benchmarks--evaluation-23) |
 | Training the loop (reasoning models, test-time scaling, agent RL) | [§14](#14-reasoning-models--test-time-scaling-for-agents-33) |
@@ -49,10 +49,10 @@ The agent loop is therefore a *component* of the harness — its core execution 
 - [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
 - [5. Tool Use & Function Calling](#5-tool-use--function-calling-19)
 - [6. The Agent Harness & Scaffold](#6-the-agent-harness--scaffold-33)
-- [7. Planning, Search & Self-Improvement Loops](#7-planning-search--self-improvement-loops-10)
+- [7. Planning, Search & Self-Improvement Loops](#7-planning-search--self-improvement-loops-11)
 - [8. Harness for RSI](#8-harness-for-rsi)
 - [9. Memory-Augmented Agents](#9-memory-augmented-agents-19)
-- [10. Multi-Agent Systems](#10-multi-agent-systems-15)
+- [10. Multi-Agent Systems](#10-multi-agent-systems-16)
 - [11. Code & SWE Agents](#11-code--swe-agents-15)
 - [12. Web, GUI & Computer-Use Agents](#12-web-gui--computer-use-agents-23)
 - [13. Benchmarks & Evaluation](#13-benchmarks--evaluation-23)
@@ -169,7 +169,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## 4. Foundations of the Agent Loop (2022–2023) (11)
 
-*The 2022–2023 papers that established the reasoning+acting loop as a recognisable pattern. This is the foundational era — recent (2024–2026) work on searching and training the loop lives in [§7](#7-planning-search--self-improvement-loops-10) and [§14](#14-reasoning-models--test-time-scaling-for-agents-33).*
+*The 2022–2023 papers that established the reasoning+acting loop as a recognisable pattern. This is the foundational era — recent (2024–2026) work on searching and training the loop lives in [§7](#7-planning-search--self-improvement-loops-11) and [§14](#14-reasoning-models--test-time-scaling-for-agents-33).*
 
 | Title | arXiv | GitHub | Year | Venue | Keywords |
 |-------|-------|--------|------|-------|----------|
@@ -252,7 +252,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | VERSE: Verified Self-Evolving Optimizer for Agent Harnesses | [2610.02616](https://arxiv.org/abs/2610.02616) | [GitHub](https://github.com/wzekai/VERSE) | 2026 | arXiv (preprint) | harness evolution, self-evolving optimizer, execution-based verification, SWE agent evaluation |
 | What Does a Harness Repair? A Preregistered Study of Visibility, Baseline Adequacy and Evaluation Defects | [2610.05533](https://arxiv.org/abs/2610.05533) | / | 2026 | arXiv (preprint) | harness search, GEPA, evaluation defects, preregistered evaluation |
 
-## 7. Planning, Search & Self-Improvement Loops (10)
+## 7. Planning, Search & Self-Improvement Loops (11)
 
 *Improving the loop itself via search, planning, self-reflection, and self-improvement over multi-turn trajectories.*
 
@@ -268,10 +268,11 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Search-o1: Agentic Search-Enhanced Large Reasoning Models | [2501.05366](https://arxiv.org/abs/2501.05366) | [GitHub](https://github.com/RUC-NLPIR/Search-o1) | 2025 | arXiv 2501.05366 | reasoning-search loop, inference-time, agentic search |
 | SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning | [2502.04780](https://arxiv.org/abs/2502.04780) | [GitHub](https://github.com/zou-group/sirius) | 2025 | NeurIPS 2025 | self-improvement loop, reasoning library, multi-agent |
 | rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking | [2501.04519](https://arxiv.org/abs/2501.04519) | [GitHub](https://github.com/microsoft/rStar) | 2025 | ICML 25 (arXiv:2501.04519) | MCTS, process preference model, self-evolution, test-time search |
+| AutoSR: Automatic Symbolic Regression by Searching Research States | [2608.16876](https://arxiv.org/abs/2608.16876) | [GitHub](https://github.com/AutoResearch-Factory/AutoSR) | 2026 | arXiv (preprint) | research-state search, proposer/reviewer loop, progressive-widening MCTS, symbolic regression |
 
 ## 8. Harness for RSI
 
-*Recursive self-improvement as a first-class harness problem. Entries below are grouped the way this list already classifies documents: **papers**, **posts** (essays / blogs / talks), **tech reports**, **production / vendor documentation**, and **benchmarks**. Distinct from [§7](#7-planning-search--self-improvement-loops-10), which covers planning, search, and self-reflection over task trajectories. Complementary to [§6](#6-the-agent-harness--scaffold-33), which already lists many 2026 papers on evolving the harness itself — those rows are cross-listed here rather than removed.*
+*Recursive self-improvement as a first-class harness problem. Entries below are grouped the way this list already classifies documents: **papers**, **posts** (essays / blogs / talks), **tech reports**, **production / vendor documentation**, and **benchmarks**. Distinct from [§7](#7-planning-search--self-improvement-loops-11), which covers planning, search, and self-reflection over task trajectories. Complementary to [§6](#6-the-agent-harness--scaffold-33), which already lists many 2026 papers on evolving the harness itself — those rows are cross-listed here rather than removed.*
 
 Three lineages appear in the papers: (1) self-improving coding / agent systems that rewrite their own agent or scaffold (ADAS, Gödel Agent, SICA, Darwin Godel Machine, HGM, Live-SWE-agent); (2) self-improving harnesses around a usually frozen backbone (RRSI, Meta-Harness, TTHE, AHE, HarnessX, VERSE, and related §6 work); (3) harnesses that supervise RSI of a *target system* (InfraRSI for training infra; KernelEvolve, CUDA Agent, daVinci-kernel, and robust-kbench for kernels). RSI-Env is an environment in which model weights and the harness may be improved together.
 
@@ -376,7 +377,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 | Self-Designed Evaluators and Warm Memory for Long-Horizon Agents | [2609.33717](https://arxiv.org/abs/2609.33717) | / | 2026 | arXiv (preprint) | agent memory architecture, self-designed evaluators, retry loop, label-free self-improvement |
 | When Should Agents Check External State? Budgeting Observations for Stored Intentions | [2609.37125](https://arxiv.org/abs/2609.37125) | / | 2026 | arXiv (preprint) | memory architecture, prospective memory, observation budgeting, harness policy |
 
-## 10. Multi-Agent Systems (15)
+## 10. Multi-Agent Systems (16)
 
 *Orchestrating multiple agents that debate, collaborate, or specialise.*
 
@@ -391,6 +392,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 | Why Do Multi-Agent LLM Systems Fail? | [2503.13657](https://arxiv.org/abs/2503.13657) | [GitHub](https://github.com/multi-agent-systems-failure-taxonomy/MAST) | 2025 | NeurIPS 2025 (Poster) | failure taxonomy, MAST, diagnostics |
 | Agensh: Scaling Organizational Intelligence to 1,024 Agents | [2609.26781](https://arxiv.org/abs/2609.26781) | / | 2026 | arXiv (preprint) | multi-agent harness, self-organization, agent scaling, shared context |
 | AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs | [2609.31590](https://arxiv.org/abs/2609.31590) | [GitHub](https://github.com/openagents-org/agentworld) | 2026 | COLM 2026 | multi-agent benchmark, long-horizon collaboration, sandbox environment, collaboration metric |
+| AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search | [2608.11250](https://arxiv.org/abs/2608.11250) | [GitHub](https://github.com/AutoResearch-Factory/AgonAlpha) | 2026 | NeurIPS 2026 Workshop (Agenthon) | adversarial reviewer, re-execution and veto, parallel budget allocation, alpha mining |
 | Group Perspective Matters: Regulating Debate Relationships Can Mitigate Blind Conformity in Multi-Agent Debate | [2608.03648](https://arxiv.org/abs/2608.03648) | / | 2026 | arXiv (preprint) | multi-agent debate, dynamic communication topology, RL-learned orchestration, blind conformity |
 | Pay for the Fault, Not the Flow: Label-Free In-Flow Multi-Agent Workflow Optimization | [2610.01017](https://arxiv.org/abs/2610.01017) | / | 2026 | arXiv (preprint) | multi-agent workflow optimization, label-free cost model, in-flow fault correction, multi-agent benchmark |
 | ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs | [2608.25992](https://arxiv.org/abs/2608.25992) | / | 2026 | EMNLP 2026 Findings | multi-agent orchestration, LLM routing, task-progress prediction, quality-cost tradeoff |
