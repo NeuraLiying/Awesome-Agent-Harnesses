@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 229 papers · 72 production harnesses / essays / talks · last updated 2026-11-30**
+**Total: 229 papers · 73 production harnesses / essays / talks · last updated 2026-11-30**
 
 ## What is an agent harness?
 
@@ -61,7 +61,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ---
 
-## 1. Production Harnesses, SDKs & Frameworks (28)
+## 1. Production Harnesses, SDKs & Frameworks (29)
 
 *These shipped products ARE agent harnesses — the artifact the rest of this list studies. Ordered by year.*
 
@@ -94,6 +94,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Orkas | [repo](https://github.com/Orkas-AI/Orkas) | 2026 | Orkas-AI | Open-source, local-first desktop AI team; Commander coordinates specialists, tools, project context, memory and skills for code and other deliverables. Supports configured providers and local coding agents; managed models are available in the packaged app. MIT, ~8.1k stars. |
 | qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for teams: a headless core running pluggable agent loops across Slack and web. MIT, ~16k stars. |
 | Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
+| Valo | [site](https://getvalo.dev/) · [tool discovery test](https://getvalo.dev/blog/codex-starting-context) | 2026 | Valo team | Workspace for AI with context controls for individual tools, skills and agents. Project memory brings back decisions when the assistant opens a related file. Closed source with a free plan. |
 | ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). Apache-2.0, ~9k stars. |
 
 ## 2. Influential Essays, Blogs & Talks (44)
