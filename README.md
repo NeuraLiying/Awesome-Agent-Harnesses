@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 212 papers · 69 production harnesses / essays / talks · last updated 2026-10-26**
+**Total: 229 papers · 73 production harnesses / essays / talks · last updated 2026-11-30**
 
 ## What is an agent harness?
 
@@ -29,70 +29,75 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 | Harness component | Where |
 |---|---|
-| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks) |
-| Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks) |
-| The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023) · [§7](#7-planning-search-self-improvement-loops) |
-| Tools & function calling | [§5](#5-tool-use--function-calling) |
-| The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold) |
-| Memory & context management | [§8](#8-memory-augmented-agents) |
-| Multi-agent orchestration | [§9](#9-multi-agent-systems) |
-| Domain harnesses (code/SWE, web/GUI) | [§10](#10-code--swe-agents) · [§11](#11-web-gui--computer-use-agents) |
-| Evaluation & stress-testing | [§12](#12-benchmarks--evaluation) |
-| Training the loop (reasoning models, test-time scaling, agent RL) | [§13](#13-reasoning-models--test-time-scaling-for-agents) |
+| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-28) |
+| Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
+| The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
+| Tools & function calling | [§5](#5-tool-use--function-calling-19) |
+| The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-34) |
+| Recursive self-improvement (agent, harness, or target system) | [§8](#8-harness-for-rsi) |
+| Memory & context management | [§9](#9-memory-augmented-agents-19) |
+| Multi-agent orchestration | [§10](#10-multi-agent-systems-15) |
+| Domain harnesses (code/SWE, web/GUI) | [§11](#11-code--swe-agents-15) · [§12](#12-web-gui--computer-use-agents-23) |
+| Evaluation & stress-testing | [§13](#13-benchmarks--evaluation-23) |
+| Training the loop (reasoning models, test-time scaling, agent RL) | [§14](#14-reasoning-models--test-time-scaling-for-agents-33) |
 
 ## Table of Contents
 
-- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks)
-- [2. Influential Essays, Blogs & Talks](#2-influential-essays-blogs--talks)
-- [3. Surveys & Position Papers](#3-surveys-position-papers)
-- [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023)
-- [5. Tool Use & Function Calling](#5-tool-use-function-calling)
-- [6. The Agent Harness & Scaffold](#6-the-agent-harness-scaffold)
-- [7. Planning, Search & Self-Improvement Loops](#7-planning-search-self-improvement-loops)
-- [8. Memory-Augmented Agents](#8-memory-augmented-agents)
-- [9. Multi-Agent Systems](#9-multi-agent-systems)
-- [10. Code & SWE Agents](#10-code-swe-agents)
-- [11. Web, GUI & Computer-Use Agents](#11-web-gui-computer-use-agents)
-- [12. Benchmarks & Evaluation](#12-benchmarks-evaluation)
-- [13. Reasoning Models & Test-Time Scaling for Agents](#13-reasoning-models-test-time-scaling-for-agents)
+- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-28)
+- [2. Influential Essays, Blogs & Talks](#2-influential-essays-blogs--talks-44)
+- [3. Surveys & Position Papers](#3-surveys--position-papers-13)
+- [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
+- [5. Tool Use & Function Calling](#5-tool-use--function-calling-19)
+- [6. The Agent Harness & Scaffold](#6-the-agent-harness--scaffold-33)
+- [7. Planning, Search & Self-Improvement Loops](#7-planning-search--self-improvement-loops-10)
+- [8. Harness for RSI](#8-harness-for-rsi)
+- [9. Memory-Augmented Agents](#9-memory-augmented-agents-19)
+- [10. Multi-Agent Systems](#10-multi-agent-systems-15)
+- [11. Code & SWE Agents](#11-code--swe-agents-15)
+- [12. Web, GUI & Computer-Use Agents](#12-web-gui--computer-use-agents-23)
+- [13. Benchmarks & Evaluation](#13-benchmarks--evaluation-23)
+- [14. Reasoning Models & Test-Time Scaling for Agents](#14-reasoning-models--test-time-scaling-for-agents-33)
 - [Related Resources](#related-resources)
 
 ---
 
-## 1. Production Harnesses, SDKs & Frameworks (26)
+## 1. Production Harnesses, SDKs & Frameworks (29)
 
 *These shipped products ARE agent harnesses — the artifact the rest of this list studies. Ordered by year.*
 
 | Name | URL | Year | Org | What it is |
 |------|-----|------|-----|------------|
-| continuedev/continue | [repo](https://github.com/continuedev/continue) | 2023 | Continue | Continue — open-source AI coding agent as a VS Code / JetBrains extension, fully local-model friendly. ~34.6k stars. Lon |
-| microsoft/autogen | [repo](https://github.com/microsoft/autogen) | 2023 | Microsoft Research | AutoGen — programming framework for building multi-agent conversational systems. ~59.4k stars. Originated the conversati |
-| paul-gauthier/aider | [repo](https://github.com/Aider-AI/aider) | 2023 | Paul Gauthier | Aider — AI pair programming in the terminal, git-aware by design. ~47k stars (canonical org: Aider-AI/aider). Predates a |
-| OpenHands/OpenHands | [repo](https://github.com/All-Hands-AI/OpenHands) | 2024 | All-Hands-AI | OpenHands (formerly OpenDevin) — open-source platform for autonomous software development with browser, terminal, and co |
-| SWE-agent/SWE-agent | [repo](https://github.com/SWE-agent/SWE-agent) | 2024 | Princeton NLP / SWE-agent | SWE-agent — agent-computer-interface (ACI) framework that takes a GitHub issue and autonomously fixes it with any LM. ~1 |
-| aaif-goose/goose | [repo](https://github.com/aaif-goose/goose) | 2024 | Block (fka Square) | Goose — Block's open-source, extensible AI agent that goes beyond code suggestions to install, execute, edit, and test c |
-| cline/cline | [repo](https://github.com/cline/cline) | 2024 | Cline | Cline (formerly Claude Dev) — autonomous coding agent shipped as VS Code extension, SDK, and CLI. ~64k stars. The most-s |
-| crewAIInc/crewAI | [repo](https://github.com/crewAIInc/crewAI) | 2024 | CrewAI | CrewAI — framework for orchestrating role-playing, collaborative autonomous AI agents (crew, task, tool). ~54.8k stars.  |
-| langchain-ai/langgraph | [repo](https://github.com/langchain-ai/langgraph) | 2024 | LangChain | LangGraph — library for building stateful, resilient multi-actor agent workflows as graphs (nodes, edges, checkpointing, |
-| anthropics/claude-code | [repo](https://github.com/anthropics/claude-code) | 2025 | Anthropic | Claude Code — Anthropic's official agentic terminal coding tool. Understands the codebase, runs tools, edits files, driv |
-| nanochat: The best ChatGPT that $100 can buy | [repo](https://github.com/karpathy/nanochat) | 2025 | Andrej Karpathy | Karpathy's self-described 'simplest experimental harness for training LLMs' — a single, minimal, hackable codebase cover |
-| openai/codex — Lightweight coding agent that runs in your terminal | [repo](https://github.com/openai/codex) | 2025 | OpenAI | Codex CLI, OpenAI's terminal-based coding agent: runs locally, integrates with VS Code/Cursor, and exposes the agent loo |
-| openai/openai-agents-python (GitHub repository) | [repo](https://github.com/openai/openai-agents-python) | 2025 | OpenAI | Source repository for the OpenAI Agents SDK: a lightweight, multi-provider framework for building agentic workflows in P |
-| wanshuiyin/Auto-claude-code-research-in-sleep | [repo](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 2025 | wanshuiyin | ARIS (Auto-Research-In-Sleep) — lightweight Markdown-only skill suite turning Claude Code into an autonomous ML-research |
-| sandbaseai/sandbase-harness | [repo](https://github.com/sandbaseai/sandbase-harness) | 2026 | SandBase | Local-first agent runtime with sandboxed sessions, MCP tools, memory, credentials, audit, and replay. |
-| Agent QA — TypeScript QA harness for web and mobile | [repo](https://github.com/vostride/agent-qa) | 2026 | Vostride | TypeScript QA harness with natural-language web/mobile tests, persistent test memory, selector self-healing, failure evidence, and MCP access. Source-available (FSL-1.1-ALv2). ~903 stars. |
-| AxisAgentic — extensible runtime & trajectory-collection framework for long-horizon agents | [repo](https://github.com/XYZ-AI-Lab/AxisAgentic) | 2026 | XYZ AI Lab (xyz-lab.ai) | Extensible runtime for long-horizon agents that executes multi-turn tool orchestration with context budgeting/. ~1120 stars.
-| dots — OpenAI's always-on personal agent (cloud workspaces, proactive research loop) | [site](https://openai.com/index/introducing-dots/) | 2026 | OpenAI | OpenAI's launch of Dots (Dev Day, 2026-09-29): always-on personal agents where each dot runs continuously in its own protected cloud workspace.
-| FrontierAgent — Apodex agent runtime, TUI & evaluation suite | [repo](https://github.com/ApodexAI/FrontierAgent) | 2026 | ApodexAI (Apodex AI, apodex.ai) | Open-source agent runtime, terminal TUI, and evaluation suite released alongside Apodex 1.1: a stateful ReAct. ~5127 stars.
-| fx — tiny, open, embeddable, native coding agent in Zig | [repo](https://github.com/vercel-labs/fx) | 2026 | Vercel (vercel-labs) | Tiny open-source Apache-2.0 coding-agent CLI written in Zig: a model-agnostic native binary with a Unix-shell-. ~3309 stars.
-| Graft — open-source context layer for coding agents | [repo](https://github.com/trailhq/Graft) | 2026 | Trail (trailhq; ex-NanoNets) | Open-source context layer for coding agents: builds a per-repo knowledge graph (tree-sitter symbol graph + LLM. ~9615 stars.
-| grok-build — xAI's terminal coding agent harness & TUI | [repo](https://github.com/xai-org/grok-build) | 2026 | xAI | xAI/SpaceXAI's production terminal coding-agent harness: fullscreen mouse-interactive Rust TUI with a dedicate. ~27231 stars.
-| Orkas | [repo](https://github.com/Orkas-AI/Orkas) | 2026 | Orkas-AI | Open-source, local-first desktop AI team; Commander coordinates specialists, tools, project context, memory and skills for code and other deliverables. Supports configured providers and local coding agents; managed models are available in the packaged app. MIT license, ~9k stars.
-| qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for organizations: a headless core runs pluggable agent loops (Pi, OpenC. ~15348 stars.
-| Valo | [site](https://getvalo.dev/) | 2026 | Valo team | Closed-source desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side with project context, memory and per-tool permissions. Free plan with optional Pro. |
-| ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) — official org "zai-org" (verified via GitHub API: hosts ChatGLM, GLM-4/5, AutoGLM, CogVideoX, CodeGeeX) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). ~7453 stars.
+| continuedev/continue | [repo](https://github.com/continuedev/continue) | 2023 | Continue | Continue — open-source AI coding agent as a VS Code / JetBrains extension and CLI, fully local-model friendly. Apache-2.0, ~36.6k stars. |
+| microsoft/autogen | [repo](https://github.com/microsoft/autogen) | 2023 | Microsoft Research | AutoGen — programming framework for building multi-agent conversational and agentic AI systems. ~62k stars. |
+| paul-gauthier/aider | [repo](https://github.com/Aider-AI/aider) | 2023 | Paul Gauthier | Aider — AI pair programming in the terminal, git-aware by design (canonical org: `Aider-AI/aider`). Apache-2.0, ~50.3k stars. |
+| OpenHands/OpenHands | [repo](https://github.com/OpenHands/OpenHands) | 2024 | OpenHands (All-Hands-AI) | OpenHands (formerly OpenDevin) — open-source platform for autonomous software development with browser, terminal, and code-editing harnesses. MIT, ~94.5k stars. |
+| SWE-agent/SWE-agent | [repo](https://github.com/SWE-agent/SWE-agent) | 2024 | Princeton NLP / SWE-agent | SWE-agent — agent-computer-interface (ACI) framework that takes a GitHub issue and autonomously fixes it with any LM (NeurIPS 2024). MIT, ~20.9k stars. |
+| aaif-goose/goose | [repo](https://github.com/aaif-goose/goose) | 2024 | Block (fka Square) | Goose — Block's open-source, extensible AI agent that goes beyond code suggestions to install, execute, edit, and test code with any LLM. Apache-2.0, ~57.1k stars. |
+| cline/cline | [repo](https://github.com/cline/cline) | 2024 | Cline | Cline (formerly Claude Dev) — autonomous coding agent shipped as VS Code extension, SDK, and CLI. Apache-2.0, ~72k stars. |
+| crewAIInc/crewAI | [repo](https://github.com/crewAIInc/crewAI) | 2024 | CrewAI | CrewAI — framework for orchestrating role-playing, collaborative autonomous AI agents (crew, task, tool). MIT, ~61.4k stars. |
+| langchain-ai/langgraph | [repo](https://github.com/langchain-ai/langgraph) | 2024 | LangChain | LangGraph — library for building stateful, resilient multi-actor agent workflows as graphs (nodes, edges, checkpointing, and human-in-the-loop). MIT, ~45.6k stars. |
+| anthropics/claude-code | [repo](https://github.com/anthropics/claude-code) | 2025 | Anthropic | Claude Code — Anthropic's official agentic terminal coding tool; understands the codebase, runs tools, edits files, and handles git workflows. ~157k stars. |
+| nanochat: The best ChatGPT that $100 can buy | [repo](https://github.com/karpathy/nanochat) | 2025 | Andrej Karpathy | Karpathy's self-described 'simplest experimental harness for training LLMs' — a single, minimal, hackable codebase covering the full training and eval pipeline. MIT, ~61k stars. |
+| openai/codex — Lightweight coding agent that runs in your terminal | [repo](https://github.com/openai/codex) | 2025 | OpenAI | Codex CLI — OpenAI's terminal-based coding agent; runs locally, integrates with VS Code/Cursor, and exposes the Codex agent loop. Apache-2.0, ~137k stars. |
+| openai/openai-agents-python (GitHub repository) | [repo](https://github.com/openai/openai-agents-python) | 2025 | OpenAI | OpenAI Agents SDK — lightweight, multi-provider Python framework for building agentic and multi-agent workflows. MIT, ~30.9k stars. |
+| wanshuiyin/Auto-claude-code-research-in-sleep | [repo](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 2025 | wanshuiyin | ARIS (Auto-Research-In-Sleep) — lightweight Markdown-only skill suite turning Claude Code into an autonomous ML-research agent loop. |
+| sandbaseai/sandbase-harness | [repo](https://github.com/sandbaseai/sandbase-harness) | 2026 | SandBase | Local-first, self-hosted agent runtime and MCP bridge with sandboxed sessions, memory, credentials, audit, and replay. Apache-2.0, ~642 stars. |
+| Agent QA — TypeScript QA harness for web and mobile | [repo](https://github.com/vostride/agent-qa) | 2026 | Vostride | TypeScript QA harness with natural-language web/mobile tests, persistent test memory, selector self-healing, failure evidence, and MCP access. Source-available (FSL-1.1-ALv2), ~828 stars. |
+| AxisAgentic — extensible runtime & trajectory-collection framework for long-horizon agents | [repo](https://github.com/XYZ-AI-Lab/AxisAgentic) | 2026 | XYZ AI Lab (xyz-lab.ai) | Extensible runtime and trajectory-collection framework for long-horizon agents with multi-turn tool orchestration and context budgeting. Apache-2.0, ~974 stars. |
+| Bello — multi-agent CLI harness for Codex, Claude Code and API models | [repo](https://github.com/Makson179/Bello) | 2026 | Makson179 | Python CLI that runs a coding task through a coder plus optional runtime supervisor, completion reviewer, adversary, and local log distiller (fine-tuned ModernBERT on CPU); coder, supervisor, reviewer and adversary each use their own model from Codex / Claude Code subscriptions or API providers. MIT, ~452 stars. |
+| dots — OpenAI's always-on personal agent (cloud workspaces, proactive research loop) | [site](https://openai.com/index/introducing-dots/) | 2026 | OpenAI | OpenAI's launch of Dots (Dev Day, 2026-09-29): always-on personal agents where each dot runs continuously in its own protected cloud workspace. |
+| FrontierAgent — Apodex agent runtime, TUI & evaluation suite | [repo](https://github.com/ApodexAI/FrontierAgent) | 2026 | ApodexAI (apodex.ai) | Open-source agent runtime, native terminal TUI, and evaluation suite with stateful ReAct and Agent Team modes. Apache-2.0, ~5.5k stars. |
+| fx — tiny, open, embeddable, native coding agent in Zig | [repo](https://github.com/vercel-labs/fx) | 2026 | Vercel (vercel-labs) | Tiny open-source coding-agent CLI written in Zig: a model-agnostic, Unix-like native binary. Apache-2.0, ~4.1k stars. |
+| grok-build — xAI's terminal coding agent harness & TUI | [repo](https://github.com/xai-org/grok-build) | 2026 | xAI | xAI/SpaceXAI's production terminal coding-agent harness: fullscreen, mouse-interactive, extensible Rust TUI. Apache-2.0, ~27.9k stars. |
+| OMK — open-source multi-agent coding CLI for the terminal | [repo](https://github.com/dmae97/omk) | 2026 | dmae97 (Geunbin Yu) | Open-source multi-agent coding CLI for the terminal, written in TypeScript: switch models mid-session, with test-passing stop conditions enforced by the harness. MIT, ~153 stars. |
+| Orbi — self-hostable GitHub delivery harness | [repo](https://github.com/orbi-build/orbi) · [site](https://orbi.build/) | 2026 | orbi-build | Self-hostable GitHub delivery harness with separate implementation and review sessions, fixes, tests, CI-gated merge, and separately requested release tasks. AGPL-3.0 / source-available, ~260 stars. |
+| Orkas | [repo](https://github.com/Orkas-AI/Orkas) | 2026 | Orkas-AI | Open-source, local-first desktop AI team; Commander coordinates specialists, tools, project context, memory and skills for code and other deliverables. Supports configured providers and local coding agents; managed models are available in the packaged app. MIT, ~8.1k stars. |
+| qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for teams: a headless core running pluggable agent loops across Slack and web. MIT, ~16k stars. |
+| Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
+| Valo | [site](https://getvalo.dev/) · [tool discovery test](https://getvalo.dev/blog/codex-starting-context) | 2026 | Valo team | Workspace for AI with context controls for individual tools, skills and agents. Project memory brings back decisions when the assistant opens a related file. Closed source with a free plan. |
+| ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). Apache-2.0, ~9k stars. |
 
-## 2. Influential Essays, Blogs & Talks (43)
+## 2. Influential Essays, Blogs & Talks (44)
 
 *High-impact, often more influential than an average paper. Long-form only.*
 
@@ -139,6 +144,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Claude Code's Next Era — Thariq Shihipar, Anthropic | Anthropic (Thariq Shihipar, Claude Code) on Latent Space (swyx) | podcast | 2026 | [link](https://www.latent.space/p/thariq) |
 | Harness Engineering for Self-Improvement | Lilian Weng (Lil'Log; ex-OpenAI) | blog | 2026 | [link](https://lilianweng.github.io/posts/2026-07-04-harness) |
 | HarnessTax: How Much Does the Harness Matter for Coding Agents? | UC Berkeley (Sky Computing Lab) + Arena Intelligence Inc. (LMArena) | study | 2026 | [link](https://harnesstax.github.io) |
+| KernelEvolve: How Meta’s Ranking Engineer Agent Optimizes AI Infrastructure | Engineering at Meta | blog | 2026 | [link](https://engineering.fb.com/2026/04/02/developer-tools/kernelevolve-how-metas-ranking-engineer-agent-optimizes-ai-infrastructure/) |
 | The new rules of context engineering for Claude 5 generation models | Anthropic | blog | 2026 | [link](https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models) |
 | Why Software Factories Fail (or: harness engineering is not enough) | HumanLayer (Dex Horthy) | essay | 2026 | [link](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md) |
 
@@ -164,7 +170,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## 4. Foundations of the Agent Loop (2022–2023) (11)
 
-*The 2022–2023 papers that established the reasoning+acting loop as a recognisable pattern. This is the foundational era — recent (2024–2026) work on searching and training the loop lives in [§7](#7-planning-search-self-improvement-loops) and [§13](#13-reasoning-models-test-time-scaling-for-agents).*
+*The 2022–2023 papers that established the reasoning+acting loop as a recognisable pattern. This is the foundational era — recent (2024–2026) work on searching and training the loop lives in [§7](#7-planning-search--self-improvement-loops-10) and [§14](#14-reasoning-models--test-time-scaling-for-agents-33).*
 
 | Title | arXiv | GitHub | Year | Venue | Keywords |
 |-------|-------|--------|------|-------|----------|
@@ -206,7 +212,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | The Bitter Lesson of Tool Calling | [2608.06370](https://arxiv.org/abs/2608.06370) | / | 2026 | arXiv (preprint) | tool-calling interface, agent-computer interface, empirical study, BFCL v4 |
 | ToolSearcher: Optimizing Tool Selection at Scale via Reinforcement Learning | [2609.30906](https://arxiv.org/abs/2609.30906) | [GitHub](https://github.com/zhenlongDai/ToolSearcher) | 2026 | NeurIPS 2026 | tool selection, agentic RL, search loop, harness-aware training |
 
-## 6. The Agent Harness & Scaffold (33)
+## 6. The Agent Harness & Scaffold (34)
 
 *Papers where the harness itself — the agent-computer interface, scaffold, runtime, or context architecture — is the contribution. The conceptual core of this list.*
 
@@ -216,14 +222,14 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | CAMEL: Communicative Agents for 'Mind' Exploration of Large Language Model Society | [2303.17760](https://arxiv.org/abs/2303.17760) | [GitHub](https://github.com/camel-ai/camel) | 2023 | NeurIPS 23 | role-playing, inception-prompting, multi-agent, framework |
 | ChatDev: Communicative Agents for Software Development | [2307.07924](https://arxiv.org/abs/2307.07924) | [GitHub](https://github.com/OpenBMB/ChatDev) | 2023 | ACL 24 | multi-agent, software-company-sim, chat-powered, role-phase |
 | Generative Agents: Interactive Simulacra of Human Behavior | [2304.03442](https://arxiv.org/abs/2304.03442) | [GitHub](https://github.com/joonspk-research/generative_agents) | 2023 | UIST 23 (ACM) | memory-stream, reflection, planning, agent-architecture |
-| MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework | [2308.00352](https://arxiv.org/abs/2308.00352) | [GitHub](https://github.com/geekan/MetaGPT) | 2023 | ICLR 24 (Oral) | multi-agent, SOP, role-specialization, software-engineering |
+| MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework | [2308.00352](https://arxiv.org/abs/2308.00352) | [GitHub](https://github.com/FoundationAgents/MetaGPT) | 2023 | ICLR 24 (Oral) | multi-agent, SOP, role-specialization, software-engineering |
 | Voyager: An Open-Ended Embodied Agent with Large Language Models | [2305.16291](https://arxiv.org/abs/2305.16291) | [GitHub](https://github.com/MineDojo/Voyager) | 2023 | arXiv (NeurIPS 23 Agent Learning in Open-Endedness workshop, Spotlight) | skill-library, automatic-curriculum, lifelong-learning, code-as-skill |
-| AgentScope: A Flexible yet Robust Multi-Agent Platform | [2402.14034](https://arxiv.org/abs/2402.14034) | [GitHub](https://github.com/modelscope/agentscope) | 2024 | arXiv 2024 (Alibaba) | multi-agent platform, fault-tolerant runtime, distributed harness, message hub |
+| AgentScope: A Flexible yet Robust Multi-Agent Platform | [2402.14034](https://arxiv.org/abs/2402.14034) | [GitHub](https://github.com/agentscope-ai/agentscope) | 2024 | arXiv 2024 (Alibaba) | multi-agent platform, fault-tolerant runtime, distributed harness, message hub |
 | An Open Platform for AI Software Developers as Generalist Agents (OpenHands / fka OpenDevin) | [2407.16741](https://arxiv.org/abs/2407.16741) | [GitHub](https://github.com/OpenHands/OpenHands) | 2024 | arXiv (OpenReview) | open-platform, generalist-agent, code-web-browser, harness-platform |
 | Perspectives and Designs Towards a Runtime for Autonomous LLM-Powered Applications (GoEX) | [2404.06921](https://arxiv.org/abs/2404.06921) | [GitHub](https://github.com/ShishirPatil/gorilla) | 2024 | arXiv (UC Berkeley / a16z) | agent runtime, execution engine, safety, permissioned actions |
 | SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering | [2405.15793](https://arxiv.org/abs/2405.15793) | [GitHub](https://github.com/swe-agent/swe-agent) | 2024 | NeurIPS 24 | agent-computer-interface, software-engineering, scaffold, SWE-bench |
-| Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models (ACE) | [2510.04618](https://arxiv.org/abs/2510.04618) | [GitHub](https://github.com/ace-agent/ace) | 2025 | ICLR 2026 (arXiv preprint Oct 2025) | context engineering, evolving playbooks, system prompt, agent memory |
-| Meta-Harness: End-to-End Optimization of Model Harnesses | [2603.28052](https://arxiv.org/abs/2603.28052) | / | 2026 | arXiv (preprint, Stanford/MIT) | harness optimization, outer-loop search, agentic proposer, code optimization |
+| Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models | [2510.04618](https://arxiv.org/abs/2510.04618) | [GitHub](https://github.com/ace-agent/ace) | 2025 | ICLR 2026 (arXiv preprint Oct 2025) | ACE, context engineering, evolving playbooks, system prompt, agent memory |
+| Meta-Harness: End-to-End Optimization of Model Harnesses | [2603.28052](https://arxiv.org/abs/2603.28052) | [GitHub](https://github.com/stanford-iris-lab/meta-harness) | 2026 | arXiv (preprint, Stanford/MIT) | harness optimization, outer-loop search, agentic proposer, code optimization |
 | Natural-Language Agent Harnesses | [2603.25723](https://arxiv.org/abs/2603.25723) | / | 2026 | arXiv (preprint) | harness representation, natural language policy, harness ablation, runtime |
 | Harnessing LLM Agents with Skill Programs (HASP) | [2605.17734](https://arxiv.org/abs/2605.17734) | / | 2026 | arXiv | skill-programs, executable-guardrails, agent-loop-intervention, self-improvement |
 | From Agent Loops to Structured Graphs: A Scheduler-Theoretic Framework (SGH) | [2604.11378](https://arxiv.org/abs/2604.11378) | / | 2026 | arXiv position paper | scheduler-theoretic, structured-graph-harness, static-DAG, 70-system-survey |
@@ -237,6 +243,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Harness Learning Enables Generalizable Test-Time Adaptation | [2609.35738](https://arxiv.org/abs/2609.35738) | / | 2026 | arXiv (preprint) | harness learning, test-time adaptation, meta-learning over executable programs, reinforcement learning for agent scaffolds |
 | Harness-Zero: Harness Distillation via Agent-as-Harness | [2609.24974](https://arxiv.org/abs/2609.24974) | [GitHub](https://github.com/metaevo-ai/harness-zero) | 2026 | arXiv (preprint) | harness-aware training, harness distillation, agent-as-harness, agent-computer interface |
 | Learning from Research: Toward Lifelong Agent Harness Evolution | [2609.40169](https://arxiv.org/abs/2609.40169) | [GitHub](https://github.com/UCSB-NLP-Chang/ScholarEvolve) | 2026 | arXiv (preprint) | harness evolution, automated agent design, lifelong adaptation, agent scaffold |
+| LEASH: Stay Safe in Agentic Robotics | [2611.14115](https://arxiv.org/abs/2611.14115) | [GitHub](https://github.com/zhuqinfeng1999/LEASH) | 2026 | arXiv (preprint) | robot agent harness, pre-execution safety gates, least-privilege leases, embodied safety benchmark |
 | Loop Engineering: Building Blocks, Adoption, and Impact | [2608.21884](https://arxiv.org/abs/2608.21884) | / | 2026 | arXiv (preprint) | loop engineering, harness engineering, autonomous agent loops, empirical mining study |
 | MESH-Harness: Self-Improving Agent Harnesses via Bandit-Guided Compositional Evolution | [2610.05300](https://arxiv.org/abs/2610.05300) | / | 2026 | arXiv (preprint) | agent harness optimization, compositional evolution, LinUCB bandits, evaluation-budget-constrained search |
 | Mixture of Self-Improving Branches For Agent Harness Optimization | [2609.37834](https://arxiv.org/abs/2609.37834) | / | 2026 | arXiv (preprint) | harness optimization, recursive self-improvement, branch-and-router, agentic coding |
@@ -256,20 +263,101 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Agent Q: Advanced Reasoning and Learning for Autonomous AI Agents | [2408.07199](https://arxiv.org/abs/2408.07199) | / | 2024 | ICLR 2025 | agent loop, MCTS, self-critique, DPO |
 | Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering | [2401.08500](https://arxiv.org/abs/2401.08500) | [GitHub](https://github.com/Codium-ai/AlphaCodium) | 2024 | arXiv:2401.08500 | test-based iterative flow, code generation, multi-stage, self-revision |
 | Efficient Tool Use with Chain-of-Abstraction Reasoning | [2401.17464](https://arxiv.org/abs/2401.17464) | / | 2024 | ACL 24 (arXiv:2401.17464) | abstract placeholders, parallel tools, planning, tool-augmented |
-| Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models | [2310.04406](https://arxiv.org/abs/2310.04406) | [GitHub](https://github.com/lapisrocks/LanguageAgentTreeSearch) | 2024 | ICML 24 (arXiv:2310.04406) | MCTS, tree search, value function, self-reflection |
+| Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models | [2310.04406](https://arxiv.org/abs/2310.04406) | [GitHub](https://github.com/andyz245/LanguageAgentTreeSearch) | 2024 | ICML 24 (arXiv:2310.04406) | MCTS, tree search, value function, self-reflection |
 | ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search | [2406.03816](https://arxiv.org/abs/2406.03816) | [GitHub](https://github.com/THUDM/ReST-MCTS) | 2024 | NeurIPS 24 (arXiv:2406.03816) | process reward, MCTS, self-training, reasoning |
 | ToRA: A Tool-Integrated Reasoning Agent for Mathematical Problem Solving | [2309.17452](https://arxiv.org/abs/2309.17452) | [GitHub](https://github.com/microsoft/ToRA) | 2024 | ICLR 2024 | tool-integrated reasoning loop, code execution, outcome RL |
 | Search-o1: Agentic Search-Enhanced Large Reasoning Models | [2501.05366](https://arxiv.org/abs/2501.05366) | [GitHub](https://github.com/RUC-NLPIR/Search-o1) | 2025 | arXiv 2501.05366 | reasoning-search loop, inference-time, agentic search |
 | SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning | [2502.04780](https://arxiv.org/abs/2502.04780) | [GitHub](https://github.com/zou-group/sirius) | 2025 | NeurIPS 2025 | self-improvement loop, reasoning library, multi-agent |
 | rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking | [2501.04519](https://arxiv.org/abs/2501.04519) | [GitHub](https://github.com/microsoft/rStar) | 2025 | ICML 25 (arXiv:2501.04519) | MCTS, process preference model, self-evolution, test-time search |
 
-## 8. Memory-Augmented Agents (19)
+## 8. Harness for RSI
+
+*Recursive self-improvement as a first-class harness problem. Entries below are grouped the way this list already classifies documents: **papers**, **posts** (essays / blogs / talks), **tech reports**, **production / vendor documentation**, and **benchmarks**. Distinct from [§7](#7-planning-search--self-improvement-loops-10), which covers planning, search, and self-reflection over task trajectories. Complementary to [§6](#6-the-agent-harness--scaffold-33), which already lists many 2026 papers on evolving the harness itself — those rows are cross-listed here rather than removed.*
+
+Three lineages appear in the papers: (1) self-improving coding / agent systems that rewrite their own agent or scaffold (ADAS, Gödel Agent, SICA, Darwin Godel Machine, HGM, Live-SWE-agent); (2) self-improving harnesses around a usually frozen backbone (RRSI, Meta-Harness, TTHE, AHE, HarnessX, VERSE, and related §6 work); (3) harnesses that supervise RSI of a *target system* (InfraRSI for training infra; KernelEvolve, CUDA Agent, daVinci-kernel, and robust-kbench for kernels). RSI-Env is an environment in which model weights and the harness may be improved together.
+
+### Papers (29)
+
+*Research papers in which a harness or RSI loop is a first-class contribution. Sorted by year then title.*
+
+| Title | arXiv | GitHub | Year | Venue | Keywords |
+|-------|-------|--------|------|-------|----------|
+| Automated Design of Agentic Systems | [2408.08435](https://arxiv.org/abs/2408.08435) | [GitHub](https://github.com/ShengranHu/ADAS) | 2024 | ICLR 2025 | ADAS, meta-agent-search, archive, agent-design |
+| Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement | [2410.04444](https://arxiv.org/abs/2410.04444) | [GitHub](https://github.com/Arvid-pku/Godel_Agent) | 2024 | ACL 2025 | recursive-self-improvement, self-referential agent, runtime self-update, Gödel machine |
+| A Self-Improving Coding Agent | [2504.15228](https://arxiv.org/abs/2504.15228) | [GitHub](https://github.com/MaximeRobeyns/self_improving_coding_agent) | 2025 | arXiv (preprint, submitted NeurIPS 2025) | self-improving coding agent, no weight updates, scaffold self-edit, SWE-Bench |
+| Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models | [2510.04618](https://arxiv.org/abs/2510.04618) | [GitHub](https://github.com/ace-agent/ace) | 2025 | ICLR 2026 (arXiv preprint Oct 2025) | ACE, context engineering, evolving playbooks, system prompt, agent memory, also-§6 |
+| Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents | [2505.22954](https://arxiv.org/abs/2505.22954) | [GitHub](https://github.com/jennyzzt/dgm) | 2025 | arXiv (preprint) | Darwin Godel Machine, archive search, frozen foundation model, self-improving coding agent |
+| Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine | [2510.21614](https://arxiv.org/abs/2510.21614) | [GitHub](https://github.com/metauto-ai/HGM) | 2025 | arXiv (preprint) | Huxley-Gödel Machine, metaproductivity, clade metric, self-improving coding agent |
+| KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta | [2512.23236](https://arxiv.org/abs/2512.23236) | / | 2025 | ISCA 2026 (arXiv:2512.23236) | agentic kernel coding, graph search, fitness and termination, heterogeneous accelerators |
+| Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly? | [2511.13646](https://arxiv.org/abs/2511.13646) | [GitHub](https://github.com/OpenAutoCoder/live-swe-agent) | 2025 | arXiv (preprint) | live scaffold evolution, self-improving SWE agent, test-time self-modification, SWE-bench |
+| Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization | [2509.14279](https://arxiv.org/abs/2509.14279) | [GitHub](https://github.com/SakanaAI/robust-kbench) | 2025 | arXiv (preprint) | agentic CUDA, robust kernel benchmark, verification, KernelBench loopholes |
+| Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses | [2604.25850](https://arxiv.org/abs/2604.25850) | [GitHub](https://github.com/china-qijizhifeng/agentic-harness-engineering) | 2026 | arXiv (preprint) | harness evolution, observability, falsifiable edit contracts, coding-agent harness |
+| Causal Improvement Graph for Agentic Harness Optimization | [2610.05039](https://arxiv.org/abs/2610.05039) | / | 2026 | arXiv (preprint) | harness optimization, meta-harness, agentic runtime, graph-governed search loop, also-§6 |
+| CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation | [2602.24286](https://arxiv.org/abs/2602.24286) | [GitHub](https://github.com/BytedTsinghua-SIA/CUDA-Agent) | 2026 | arXiv (preprint) | agentic RL, CUDA kernels, skill-augmented environment, execution-based reward |
+| daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization | [2606.16497](https://arxiv.org/abs/2606.16497) | [GitHub](https://github.com/GAIR-NLP/daVinci-kernel) | 2026 | arXiv (preprint) | agentic RL, evolving skill library, CUDA/Triton kernels, execution-based verification |
+| DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution | [2607.26722](https://arxiv.org/abs/2607.26722) | / | 2026 | arXiv (preprint) | harness self-evolution, experience recalibration, scaffold search, LLM agents, also-§6 |
+| EvolveNet: Collaborative Harness Evolution for Agent Self-Improvement | [2608.04968](https://arxiv.org/abs/2608.04968) | [GitHub](https://github.com/junnie00/EvolveNet) | 2026 | arXiv (preprint) | harness evolution, collaborative self-improvement, program aggregation, multi-agent, also-§6 |
+| Harness Evolution as Learning: Approximation, Generalization, and Optimization Limits of Self-Improving Personal Agents | [2609.36892](https://arxiv.org/abs/2609.36892) | [GitHub](https://github.com/ZyGan1999/self-evolving-harness-as-learning) | 2026 | arXiv (preprint) | self-evolving harness, personal agents, harness evaluation benchmark, learning theory (approximation/generalization/optimization), also-§6 |
+| Harness Learning Enables Generalizable Test-Time Adaptation | [2609.35738](https://arxiv.org/abs/2609.35738) | / | 2026 | arXiv (preprint) | harness learning, test-time adaptation, meta-learning over executable programs, reinforcement learning for agent scaffolds, also-§6 |
+| Harness-Zero: Harness Distillation via Agent-as-Harness | [2609.24974](https://arxiv.org/abs/2609.24974) | [GitHub](https://github.com/metaevo-ai/harness-zero) | 2026 | arXiv (preprint) | harness-aware training, harness distillation, agent-as-harness, agent-computer interface, also-§6 |
+| Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses | [2611.22299](https://arxiv.org/abs/2611.22299) | / | 2026 | arXiv (preprint) | self-improving harness, modular validation gates, evaluator tampering, unifying framework |
+| HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry | [2606.14249](https://arxiv.org/abs/2606.14249) | [GitHub](https://github.com/Darwin-Agent/HarnessX) | 2026 | arXiv (preprint) | evolvable harness foundry, trace-driven adaptation, harness-model loop, official project page |
+| InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure | [2611.11558](https://arxiv.org/abs/2611.11558) | [GitHub](https://github.com/TokenRhythm/InfraRSI) | 2026 | arXiv (preprint) | training-infrastructure RSI, lock-contract, invariant verification, experience bank |
+| Learning from Research: Toward Lifelong Agent Harness Evolution | [2609.40169](https://arxiv.org/abs/2609.40169) | [GitHub](https://github.com/UCSB-NLP-Chang/ScholarEvolve) | 2026 | arXiv (preprint) | harness evolution, automated agent design, lifelong adaptation, agent scaffold, also-§6 |
+| MESH-Harness: Self-Improving Agent Harnesses via Bandit-Guided Compositional Evolution | [2610.05300](https://arxiv.org/abs/2610.05300) | / | 2026 | arXiv (preprint) | agent harness optimization, compositional evolution, LinUCB bandits, evaluation-budget-constrained search, also-§6 |
+| Meta-Harness: End-to-End Optimization of Model Harnesses | [2603.28052](https://arxiv.org/abs/2603.28052) | [GitHub](https://github.com/stanford-iris-lab/meta-harness) | 2026 | arXiv (preprint, Stanford/MIT) | harness optimization, outer-loop search, agentic proposer, code optimization, also-§6 |
+| Mixture of Self-Improving Branches For Agent Harness Optimization | [2609.37834](https://arxiv.org/abs/2609.37834) | / | 2026 | arXiv (preprint) | harness optimization, recursive self-improvement, branch-and-router, agentic coding, also-§6 |
+| RRSI: Regularized Recursive Self-Improvement of Agent Harnesses | [2609.24972](https://arxiv.org/abs/2609.24972) | [GitHub](https://github.com/google-research/rrsi) | 2026 | arXiv (preprint) | agent harness, recursive self-improvement, harness evolution regularization, agent evaluation, also-§6 |
+| RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents | [2611.01736](https://arxiv.org/abs/2611.01736) | / | 2026 | arXiv (preprint) | RSI environment, model-and-harness co-improvement, host controller, open-ended evaluation |
+| TTHE: Test-Time Harness Evolution | [2607.08124](https://arxiv.org/abs/2607.08124) | [GitHub](https://github.com/junnie00/TTHE) | 2026 | arXiv (preprint) | test-time adaptation, harness evolution, scaffold, agentic search, also-§6 |
+| VERSE: Verified Self-Evolving Optimizer for Agent Harnesses | [2610.02616](https://arxiv.org/abs/2610.02616) | [GitHub](https://github.com/wzekai/VERSE) | 2026 | arXiv (preprint) | harness evolution, self-evolving optimizer, execution-based verification, SWE agent evaluation, also-§6 |
+
+### Posts (essays, blogs & talks) (2)
+
+*Long-form only, same columns as [§2](#2-influential-essays-blogs--talks-44). A blog or engineering post is not a paper row.*
+
+| Title | Author / Org | Type | Year | Link |
+|-------|--------------|------|------|------|
+| Harness Engineering for Self-Improvement | Lilian Weng (Lil'Log; ex-OpenAI) | blog | 2026 | [link](https://lilianweng.github.io/posts/2026-07-04-harness) |
+| KernelEvolve: How Meta’s Ranking Engineer Agent Optimizes AI Infrastructure | Engineering at Meta | blog | 2026 | [link](https://engineering.fb.com/2026/04/02/developer-tools/kernelevolve-how-metas-ranking-engineer-agent-optimizes-ai-infrastructure/) |
+
+Both posts are already listed in §2; the rows above are cross-links. The Meta post is the Engineering at Meta blog accompanying the ISCA 2026 paper above.
+
+### Tech reports
+
+This repository already files arXiv documents whose titles or venues say “Technical Report” *inside paper tables* (for example TaoLive, 2608.15763, in §6, and other industry technical reports in §11 / §12 / §14). No additional RSI-specific standalone tech report with a verifiable canonical URL met the inclusion bar in the 2026-11-27 audit. KernelEvolve is an ISCA 2026 paper (Papers) plus an Engineering at Meta blog (Posts). INT21 is vendor documentation, not a tech report.
+
+### Production / vendor documentation (1)
+
+*Same columns as [§1](#1-production-harnesses-sdks--frameworks-28). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
+
+| Name | URL | Year | Org | What it is |
+|------|-----|------|-----|------------|
+| INT21 Inference Engine Factory | [product page](https://int21.ai/products/inference-engine-factory/) | 2026 | INT21 | Vendor description of an agent swarm that searches kernels, drivers, and a serving stack to produce a deployable independent inference engine, validated on the target GPU. Related official essay: [Addressing the Inference Bottleneck](https://int21.ai/insights/addressing-the-inference-bottleneck/). Public docs are not a reproducible method spec; do not treat reported comparisons to SGLang / vLLM / TensorRT-LLM as verified experimental results. |
+
+### Benchmarks & environments (3)
+
+Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, not itself an RSI method. All three benchmarks below (Evo-Bench, EvoHarnessBench, and Infrathon) are already in [§13](#13-benchmarks--evaluation-23) and are cross-listed here. RSI-Env is both an environment and a method paper and is listed under Papers.
+
+| Title | arXiv | GitHub | Year | Venue | Keywords |
+|-------|-------|--------|------|-------|----------|
+| Evo-Bench: Can Language Models Improve Agent Harness? | [2608.09096](https://arxiv.org/abs/2608.09096) | [GitHub](https://github.com/RUCAIBox/Evo-Bench) | 2026 | arXiv (preprint) | benchmark, agent harness, harness improvement, LLM agents, also-§13 |
+| EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness? | [2609.04280](https://arxiv.org/abs/2609.04280) | / | 2026 | arXiv (preprint) | benchmark, harness evolution, harness-induced forgetting, agent retention/adaptation, also-§13 |
+| Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization | [2611.11995](https://arxiv.org/abs/2611.11995) | [GitHub](https://github.com/InfrathonX/Infrathon) | 2026 | arXiv (preprint) | infrastructure benchmark, long-horizon evaluation, isolated judge, premature completion, also-§13 |
+
+### See also
+
+- Adjacent posts already in [§2](#2-influential-essays-blogs--talks-44), not first-class Harness-for-RSI entries: Anthropic, [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps); [HarnessTax](https://harnesstax.github.io); HumanLayer, [Why Software Factories Fail](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md).
+- Adjacent papers already listed, not duplicated as rows here: Voyager and HASP ([§6](#6-the-agent-harness--scaffold-33)); *What Does a Harness Repair?* ([§6](#6-the-agent-harness--scaffold-33); current arXiv title has been updated in [v4](https://arxiv.org/abs/2610.05533)); HEAR ([§6](#6-the-agent-harness--scaffold-33), harness–engine serving interface, not an RSI method); Harness-of-Harness ([§11](#11-code--swe-agents-15)); Training Agents to Evolve with Their Harness (TaoLive technical report, [§6](#6-the-agent-harness--scaffold-33)) and VACE ([§14](#14-reasoning-models--test-time-scaling-for-agents-33)) for harness-aware / co-evolutionary training.
+- Official project pages named by papers, used in provenance but not substituted for a missing official method repo: [RRSI](https://regularized-rsi.com/), [EvoHarnessBench](https://mas-orchestra.salesforceresearch.ai/evoharness/), [ADAS](https://www.shengranhu.com/ADAS/), [CUDA Agent](https://cuda-agent.github.io/), [HarnessX](https://darwin-agent.github.io/HarnessX/), [Meta-Harness](https://yoonholee.com/meta-harness/).
+
+## 9. Memory-Augmented Agents (19)
 
 *Memory and context management — how a harness carries state across turns and sessions.*
 
 | Title | arXiv | GitHub | Year | Venue | Keywords |
 |-------|-------|--------|------|-------|----------|
-| MemGPT: Towards LLMs as Operating Systems | [2310.08560](https://arxiv.org/abs/2310.08560) | [GitHub](https://github.com/cpacker/MemGPT) | 2023 | arXiv:2310.08560 (COLM 2024) | virtual memory, OS-inspired, context management, multi-session chat |
+| MemGPT: Towards LLMs as Operating Systems | [2310.08560](https://arxiv.org/abs/2310.08560) | [GitHub](https://github.com/letta-ai/letta) | 2023 | arXiv:2310.08560 (COLM 2024) | virtual memory, OS-inspired, context management, multi-session chat |
 | MemoryBank: Enhancing Large Language Models with Long-Term Memory | [2305.10250](https://arxiv.org/abs/2305.10250) | [GitHub](https://github.com/zhongwanjun/MemoryBank-SiliconFriend) | 2023 | arXiv:2305.10250 (AAAI 2024) | long-term memory, Ebbinghaus forgetting, personality, companion chatbot |
 | Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo) | [2402.17753](https://arxiv.org/abs/2402.17753) | [GitHub](https://github.com/snap-research/locomo) | 2024 | ACL 2024 (arXiv:2402.17753) | benchmark, long-term dialogue, temporal reasoning, event graph |
 | Letta (formerly MemGPT): open-source framework for stateful, self-editing-memory LLM agents | / | [GitHub](https://github.com/letta-ai/letta) | 2024 | Open-source framework (software; not a paper) | self-editing memory, memory blocks, stateful agents, tool-calling |
@@ -289,14 +377,14 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Self-Designed Evaluators and Warm Memory for Long-Horizon Agents | [2609.33717](https://arxiv.org/abs/2609.33717) | / | 2026 | arXiv (preprint) | agent memory architecture, self-designed evaluators, retry loop, label-free self-improvement |
 | When Should Agents Check External State? Budgeting Observations for Stored Intentions | [2609.37125](https://arxiv.org/abs/2609.37125) | / | 2026 | arXiv (preprint) | memory architecture, prospective memory, observation budgeting, harness policy |
 
-## 9. Multi-Agent Systems (15)
+## 10. Multi-Agent Systems (15)
 
 *Orchestrating multiple agents that debate, collaborate, or specialise.*
 
 | Title | arXiv | GitHub | Year | Venue | Keywords |
 |-------|-------|--------|------|-------|----------|
 | AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation | [2308.08155](https://arxiv.org/abs/2308.08155) | [GitHub](https://github.com/microsoft/autogen) | 2023 | COLM 2024 (arXiv Aug 2023) | multi-agent conversation, conversable agents, framework |
-| ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate | [2308.07201](https://arxiv.org/abs/2308.07201) | [GitHub](https://github.com/chanchimin/ChatEval) | 2023 | ICLR 2024 | multi-agent debate, LLM evaluation, referee team |
+| ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate | [2308.07201](https://arxiv.org/abs/2308.07201) | [GitHub](https://github.com/thunlp/ChatEval) | 2023 | ICLR 2024 | multi-agent debate, LLM evaluation, referee team |
 | Improving Factuality and Reasoning in Language Models through Multiagent Debate | [2305.14325](https://arxiv.org/abs/2305.14325) | [GitHub](https://github.com/composable-models/llm_multiagent_debate) | 2023 | ICML 2024 (arXiv May 2023) | multi-agent debate, factuality, test-time scaling, society of minds |
 | MACM: Utilizing a Multi-Agent System for Condition Mining in Solving Complex Mathematical Problems | [2404.04735](https://arxiv.org/abs/2404.04735) | [GitHub](https://github.com/bin123apple/MACM) | 2024 | NeurIPS 2024 (Poster) | math reasoning, condition mining, prompting |
 | More Agents Is All You Need | [2402.05120](https://arxiv.org/abs/2402.05120) | [GitHub](https://github.com/MoreAgentsIsAllYouNeed/AgentForest) | 2024 | TMLR (Transactions on Machine Learning Research) | scaling, sampling-and-voting, Agent Forest |
@@ -311,7 +399,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Two Calls Beat Five Agents: Evaluating Multi-Agent Pipelines Against Self-Refinement for Local Language Models | [2607.26922](https://arxiv.org/abs/2607.26922) | / | 2026 | arXiv (preprint) | multi-agent pipelines, self-refinement, local/small models, harness evaluation |
 | Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems | [2607.07989](https://arxiv.org/abs/2607.07989) | [GitHub](https://github.com/YufeiXIA/AgentLocate) | 2026 | COLM 2026 | multi-agent failure localization, LLM-as-judge verification loop, MAST failure taxonomy, harness diagnostics |
 
-## 10. Code & SWE Agents (15)
+## 11. Code & SWE Agents (15)
 
 *Domain harnesses for software engineering — the cleanest measurable testbed for harness design.*
 
@@ -333,7 +421,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Mid-Harness: Scaling Actions Between Model and Harness for Terminal Agents | [2609.39982](https://arxiv.org/abs/2609.39982) | / | 2026 | arXiv (preprint) | test-time scaling, action verification, terminal agent, harness scaffold |
 | openJiuwen: Beyond Static Harnesses for Long-Horizon Coding Agents | [2608.27969](https://arxiv.org/abs/2608.27969) | [GitHub](https://github.com/openJiuwen-ai/jiuwenswarm) | 2026 | arXiv (preprint) | agent harness, coding agents, multi-agent orchestration, SWE-bench |
 
-## 11. Web, GUI & Computer-Use Agents (23)
+## 12. Web, GUI & Computer-Use Agents (23)
 
 *Domain harnesses for the web, desktop GUIs, and computer use.*
 
@@ -363,7 +451,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | WebRetriever: A Large-Scale Comprehensive Benchmark for Efficient Web Agent Evaluation | [2607.06118](https://arxiv.org/abs/2607.06118) | [GitHub](https://github.com/Mininglamp-AI/WebRetriever) | 2026 | arXiv (preprint) | web-agent benchmark, evaluation harness, LLM-as-judge, browser agent |
 | Wuying-Browser-Agent: Real-World Centric Fundamental Long-Horizon Browser Agents | [2608.17319](https://arxiv.org/abs/2608.17319) | / | 2026 | arXiv (preprint) | browser agent, agent-computer interface, harness-aware training, web benchmark |
 
-## 12. Benchmarks & Evaluation (21)
+## 13. Benchmarks & Evaluation (23)
 
 *Evaluation suites that stress-test agent harnesses.*
 
@@ -379,11 +467,13 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Evaluation and Benchmarking of LLM Agents: A Survey | [2507.21504](https://arxiv.org/abs/2507.21504) | [GitHub](https://github.com/Asaf-Yehudai/LLM-Agent-Evaluation-Survey) | 2025 | arXiv | evaluation taxonomy, survey, reliability, metrics |
 | tau^2-Bench: Evaluating Conversational Agents in a Dual-Control Environment | [2506.07982](https://arxiv.org/abs/2506.07982) | [GitHub](https://github.com/sierra-research/tau2-bench) | 2025 | arXiv | dual-control, Dec-POMDP, user coordination, compositional tasks |
 | ClawBench: Can AI Agents Complete Everyday Online Tasks? | [2604.08523](https://arxiv.org/abs/2604.08523) | [GitHub](https://github.com/TIGER-AI-Lab/ClawBench) | 2026 | arXiv (preprint) | live-web, multi-harness, state-based scoring, trace capture |
+| Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution | [2610.17816](https://arxiv.org/abs/2610.17816) | [GitHub](https://github.com/OpenBMB/EC2-Bench) | 2026 | arXiv (preprint) | EC²-Bench (EC2-Bench), edge-cloud collaboration, cloud cost, privacy exposure |
 | Evo-Bench: Can Language Models Improve Agent Harness? | [2608.09096](https://arxiv.org/abs/2608.09096) | [GitHub](https://github.com/RUCAIBox/Evo-Bench) | 2026 | arXiv (preprint) | benchmark, agent harness, harness improvement, LLM agents |
 | EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness? | [2609.04280](https://arxiv.org/abs/2609.04280) | / | 2026 | arXiv (preprint) | benchmark, harness evolution, harness-induced forgetting, agent retention/adaptation |
 | Grounded Checklist Partial Credit for Agent Skill Trajectories | [2608.27487](https://arxiv.org/abs/2608.27487) | / | 2026 | arXiv (preprint) | agent evaluation, partial-credit scoring, agent skills (SKILL.md), SkillsBench |
 | HarnessOpt-Bench: Evaluating LLMs at Harness Optimization | [2608.06301](https://arxiv.org/abs/2608.06301) | / | 2026 | arXiv (preprint) | benchmark, harness-optimization, trusted-execution, agent-evaluation |
 | HarnessSafe: Evaluating Safety Across Persistent Carriers in Agent Harnesses | [2608.06984](https://arxiv.org/abs/2608.06984) | / | 2026 | arXiv (preprint) | safety benchmark, harness evaluation, persistent carriers, cross-harness containment |
+| Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization | [2611.11995](https://arxiv.org/abs/2611.11995) | [GitHub](https://github.com/InfrathonX/Infrathon) | 2026 | arXiv (preprint) | infrastructure benchmark, long-horizon evaluation, isolated judge, premature completion |
 | Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading | [2607.08964](https://arxiv.org/abs/2607.08964) | [GitHub](https://github.com/zli12321/LHTB) | 2026 | arXiv (preprint) | benchmark, long-horizon agents, terminal agents, dense reward grading |
 | PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting | [2606.08878](https://arxiv.org/abs/2606.08878) | [GitHub](https://github.com/WhymustIhaveaname/PerspectiveGap) | 2026 | arXiv (preprint) | benchmark, orchestration prompts, sub-agent context, multi-agent harness |
 | Rethinking the Evaluation of Harness Evolution for Agents | [2607.12227](https://arxiv.org/abs/2607.12227) | [GitHub](https://github.com/rethinking-harness-evolution/code) | 2026 | arXiv (preprint) | harness evolution, evaluation methodology, test-time scaling, benchmark study |
@@ -391,7 +481,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | SWE-bench Science: Can Coding Agents Resolve Engineering Tasks in Science? | [2608.19799](https://arxiv.org/abs/2608.19799) | [GitHub](https://github.com/OpenMOSS/SWE-bench-Science) | 2026 | arXiv (preprint) | SWE-bench-family benchmark, coding agents, scientific software engineering, failure analysis |
 | UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks | [2607.08768](https://arxiv.org/abs/2607.08768) | [GitHub](https://github.com/HKU-MMLab/UniClawBench) | 2026 | arXiv (preprint) | benchmark, harness-vs-model study, proactive agents, real-world environments |
 
-## 13. Reasoning Models & Test-Time Scaling for Agents (33)
+## 14. Reasoning Models & Test-Time Scaling for Agents (33)
 
 *Training the loop: reasoning models, test-time scaling, and multi-turn RL for agents.*
 
@@ -410,8 +500,8 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning | [2511.16043](https://arxiv.org/abs/2511.16043) | [GitHub](https://github.com/aiming-lab/Agent0) | 2025 | arXiv 2511.16043 | self-evolution loop, zero-data, tool-integrated reasoning |
 | AgentEvolver: Towards Efficient Self-Evolving Agent System | [2511.10395](https://arxiv.org/abs/2511.10395) | [GitHub](https://github.com/modelscope/AgentEvolver) | 2025 | arXiv 2511.10395 | self-evolution loop, self-questioning, self-attributing |
 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning | [2501.12948](https://arxiv.org/abs/2501.12948) | [GitHub](https://github.com/deepseek-ai/DeepSeek-R1) | 2025 | Nature (DOI 10.1038/s41586-025-09422-z); arXiv 2501.12948 | pure-RL-reasoning, RLVR, GRPO, self-reflection |
-| RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning | [2504.20073](https://arxiv.org/abs/2504.20073) | [GitHub](https://github.com/RAGEN-AI/RAGEN) | 2025 | arXiv 2504.20073 | multi-turn-agent-RL, trajectory-level-RL, StarPO, Echo-Trap |
-| ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning | [2503.19470](https://arxiv.org/abs/2503.19470) | [GitHub](https://github.com/Agent-RL/ReSearch) | 2025 | NeurIPS 2025 (arXiv 2503.19470) | reasoning-search-RL, multi-hop, self-correction, no-SFT |
+| RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning | [2504.20073](https://arxiv.org/abs/2504.20073) | [GitHub](https://github.com/mll-lab-nu/RAGEN) | 2025 | arXiv 2504.20073 | multi-turn-agent-RL, trajectory-level-RL, StarPO, Echo-Trap |
+| ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning | [2503.19470](https://arxiv.org/abs/2503.19470) | [GitHub](https://github.com/Agent-RL/ReCall) | 2025 | NeurIPS 2025 (arXiv 2503.19470) | reasoning-search-RL, multi-hop, self-correction, no-SFT |
 | ReTool: Reinforcement Learning for Strategic Tool Use in LLMs | [2504.11536](https://arxiv.org/abs/2504.11536) | [GitHub](https://github.com/ReTool-RL/ReTool) | 2025 | arXiv 2504.11536 (ByteDance Seed) | tool-integrated-RL, code-execution, outcome-reward, aha-moment |
 | Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning | [2503.09516](https://arxiv.org/abs/2503.09516) | [GitHub](https://github.com/PeterGriffinJin/Search-R1) | 2025 | COLM 2025 (arXiv 2503.09516) | retrieval-augmented-RL, retrieved-token-masking, reasoning-search, outcome-reward |
 | s1: Simple test-time scaling | [2501.19393](https://arxiv.org/abs/2501.19393) | [GitHub](https://github.com/simplescaling/s1) | 2025 | EMNLP 2025 (arXiv 2501.19393) | test-time-scaling, budget-forcing, reasoning-distillation, small-data-sft |
@@ -419,7 +509,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Cross-Rollout Bellman Closure for Long-Horizon Agentic Reinforcement Learning | [2609.35082](https://arxiv.org/abs/2609.35082) | / | 2026 | arXiv (preprint) | step-level credit assignment, multi-turn agentic RL, GRPO, Bellman closure |
 | CUA-Sandbox: Efficient Environments for Computer-Use Agent Reinforcement Learning | [2609.32750](https://arxiv.org/abs/2609.32750) | [GitHub](https://github.com/windskyyx/Cua-Sandbox) | 2026 | arXiv (preprint) | environment-for-agent-RL, computer-use agent, sandbox runtime, RL rollout infrastructure |
 | Explore More, Drift Less: Outcome-Only Reinforcement Learning Can Suffice for Long-Horizon Interactive Agents | [2609.01245](https://arxiv.org/abs/2609.01245) | [GitHub](https://github.com/AlibabaResearch/SignalCoverageRL) | 2026 | arXiv (preprint) | outcome-only agentic RL, long-horizon interactive agents, on-policy loop training, test-time interaction budget |
-| From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement | [2607.23802](https://arxiv.org/abs/2607.23802) | [GitHub](https://github.com/wangqinsi1/RLSVR) | 2026 | COLM 2026 | self-play RL environment, self-verifiable rewards, multi-agent harness, LLM self-improvement |
+| From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement | [2607.23802](https://arxiv.org/abs/2607.23802) | [GitHub](https://github.com/wangqinsi1/Vision-Zero) | 2026 | COLM 2026 | self-play RL environment, self-verifiable rewards, multi-agent harness, LLM self-improvement |
 | HarnessBandit: Joint Learnability–Transferability Scheduling for Multi-Harness Agentic Reinforcement Learning | [2609.13739](https://arxiv.org/abs/2609.13739) | / | 2026 | arXiv (preprint) | harness-aware training, multi-harness scheduling, agentic RL / GRPO, agent-computer interface |
 | OpenForgeRL: Train Harness-native Agents in Any Environment | [2607.21557](https://arxiv.org/abs/2607.21557) | [GitHub](https://github.com/MSR-Orchard/OpenForge-RL) | 2026 | arXiv (preprint) | harness-aware RL training, agent rollout orchestration, tool/GUI agents, training-in-the-harness |
 | Scaling Verifiable Environments for Long-horizon Work Agents | [2610.04906](https://arxiv.org/abs/2610.04906) | / | 2026 | arXiv (preprint) | verifiable environments, agent RL post-training, long-horizon work agents, environment synthesis |
