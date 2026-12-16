@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 229 papers · 72 production harnesses / essays / talks · last updated 2026-11-30**
+**Total: 230 papers · 72 production harnesses / essays / talks · last updated 2026-12-16**
 
 ## What is an agent harness?
 
@@ -33,7 +33,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
 | The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
-| The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-34) |
+| The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-35) |
 | Recursive self-improvement (agent, harness, or target system) | [§8](#8-harness-for-rsi) |
 | Memory & context management | [§9](#9-memory-augmented-agents-19) |
 | Multi-agent orchestration | [§10](#10-multi-agent-systems-15) |
@@ -48,7 +48,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 - [3. Surveys & Position Papers](#3-surveys--position-papers-13)
 - [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
 - [5. Tool Use & Function Calling](#5-tool-use--function-calling-19)
-- [6. The Agent Harness & Scaffold](#6-the-agent-harness--scaffold-33)
+- [6. The Agent Harness & Scaffold](#6-the-agent-harness--scaffold-35)
 - [7. Planning, Search & Self-Improvement Loops](#7-planning-search--self-improvement-loops-10)
 - [8. Harness for RSI](#8-harness-for-rsi)
 - [9. Memory-Augmented Agents](#9-memory-augmented-agents-19)
@@ -211,7 +211,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | The Bitter Lesson of Tool Calling | [2608.06370](https://arxiv.org/abs/2608.06370) | / | 2026 | arXiv (preprint) | tool-calling interface, agent-computer interface, empirical study, BFCL v4 |
 | ToolSearcher: Optimizing Tool Selection at Scale via Reinforcement Learning | [2609.30906](https://arxiv.org/abs/2609.30906) | [GitHub](https://github.com/zhenlongDai/ToolSearcher) | 2026 | NeurIPS 2026 | tool selection, agentic RL, search loop, harness-aware training |
 
-## 6. The Agent Harness & Scaffold (34)
+## 6. The Agent Harness & Scaffold (35)
 
 *Papers where the harness itself — the agent-computer interface, scaffold, runtime, or context architecture — is the contribution. The conceptual core of this list.*
 
@@ -234,6 +234,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | From Agent Loops to Structured Graphs: A Scheduler-Theoretic Framework (SGH) | [2604.11378](https://arxiv.org/abs/2604.11378) | / | 2026 | arXiv position paper | scheduler-theoretic, structured-graph-harness, static-DAG, 70-system-survey |
 | Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report | [2608.15763](https://arxiv.org/abs/2608.15763) | / | 2026 | arXiv | harness-aware training, harness overfitting, runtime adaptation, agent RL |
 | Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy | [2606.24177](https://arxiv.org/abs/2606.24177) | [GitHub](https://github.com/AutoResearch-Factory/Agon) | 2026 | arXiv (preprint) | prompt economy, minimal prompt footprint, research harness, long-running autonomy |
+| AION: Next-Generation Tasks and Practical Harness for Time Series | [2605.25045](https://arxiv.org/abs/2605.25045) | [GitHub](https://github.com/ztxtech/aion) | 2026 | arXiv (preprint) | time-series research harness, lifecycle hooks, layered review, forecast audit, evidence checks |
 | Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving | [2610.06597](https://arxiv.org/abs/2610.06597) | / | 2026 | arXiv (preprint) | harness-engine interface, agentic LLM serving, KV-cache coordination, serving protocol |
 | Causal Improvement Graph for Agentic Harness Optimization | [2610.05039](https://arxiv.org/abs/2610.05039) | / | 2026 | arXiv (preprint) | harness optimization, meta-harness, agentic runtime, graph-governed search loop |
 | DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution | [2607.26722](https://arxiv.org/abs/2607.26722) | / | 2026 | arXiv (preprint) | harness self-evolution, experience recalibration, scaffold search, LLM agents |
@@ -271,7 +272,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## 8. Harness for RSI
 
-*Recursive self-improvement as a first-class harness problem. Entries below are grouped the way this list already classifies documents: **papers**, **posts** (essays / blogs / talks), **tech reports**, **production / vendor documentation**, and **benchmarks**. Distinct from [§7](#7-planning-search--self-improvement-loops-10), which covers planning, search, and self-reflection over task trajectories. Complementary to [§6](#6-the-agent-harness--scaffold-33), which already lists many 2026 papers on evolving the harness itself — those rows are cross-listed here rather than removed.*
+*Recursive self-improvement as a first-class harness problem. Entries below are grouped the way this list already classifies documents: **papers**, **posts** (essays / blogs / talks), **tech reports**, **production / vendor documentation**, and **benchmarks**. Distinct from [§7](#7-planning-search--self-improvement-loops-10), which covers planning, search, and self-reflection over task trajectories. Complementary to [§6](#6-the-agent-harness--scaffold-35), which already lists many 2026 papers on evolving the harness itself — those rows are cross-listed here rather than removed.*
 
 Three lineages appear in the papers: (1) self-improving coding / agent systems that rewrite their own agent or scaffold (ADAS, Gödel Agent, SICA, Darwin Godel Machine, HGM, Live-SWE-agent); (2) self-improving harnesses around a usually frozen backbone (RRSI, Meta-Harness, TTHE, AHE, HarnessX, VERSE, and related §6 work); (3) harnesses that supervise RSI of a *target system* (InfraRSI for training infra; KernelEvolve, CUDA Agent, daVinci-kernel, and robust-kbench for kernels). RSI-Env is an environment in which model weights and the harness may be improved together.
 
@@ -347,7 +348,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 ### See also
 
 - Adjacent posts already in [§2](#2-influential-essays-blogs--talks-44), not first-class Harness-for-RSI entries: Anthropic, [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps); [HarnessTax](https://harnesstax.github.io); HumanLayer, [Why Software Factories Fail](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md).
-- Adjacent papers already listed, not duplicated as rows here: Voyager and HASP ([§6](#6-the-agent-harness--scaffold-33)); *What Does a Harness Repair?* ([§6](#6-the-agent-harness--scaffold-33); current arXiv title has been updated in [v4](https://arxiv.org/abs/2610.05533)); HEAR ([§6](#6-the-agent-harness--scaffold-33), harness–engine serving interface, not an RSI method); Harness-of-Harness ([§11](#11-code--swe-agents-15)); Training Agents to Evolve with Their Harness (TaoLive technical report, [§6](#6-the-agent-harness--scaffold-33)) and VACE ([§14](#14-reasoning-models--test-time-scaling-for-agents-33)) for harness-aware / co-evolutionary training.
+- Adjacent papers already listed, not duplicated as rows here: Voyager and HASP ([§6](#6-the-agent-harness--scaffold-35)); *What Does a Harness Repair?* ([§6](#6-the-agent-harness--scaffold-35); current arXiv title has been updated in [v4](https://arxiv.org/abs/2610.05533)); HEAR ([§6](#6-the-agent-harness--scaffold-35), harness–engine serving interface, not an RSI method); Harness-of-Harness ([§11](#11-code--swe-agents-15)); Training Agents to Evolve with Their Harness (TaoLive technical report, [§6](#6-the-agent-harness--scaffold-35)) and VACE ([§14](#14-reasoning-models--test-time-scaling-for-agents-33)) for harness-aware / co-evolutionary training.
 - Official project pages named by papers, used in provenance but not substituted for a missing official method repo: [RRSI](https://regularized-rsi.com/), [EvoHarnessBench](https://mas-orchestra.salesforceresearch.ai/evoharness/), [ADAS](https://www.shengranhu.com/ADAS/), [CUDA Agent](https://cuda-agent.github.io/), [HarnessX](https://darwin-agent.github.io/HarnessX/), [Meta-Harness](https://yoonholee.com/meta-harness/).
 
 ## 9. Memory-Augmented Agents (19)
