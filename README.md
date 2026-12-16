@@ -29,7 +29,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 | Harness component | Where |
 |---|---|
-| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-28) |
+| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-29) |
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
 | The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-10) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
@@ -43,7 +43,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## Table of Contents
 
-- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-28)
+- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-29)
 - [2. Influential Essays, Blogs & Talks](#2-influential-essays-blogs--talks-44)
 - [3. Surveys & Position Papers](#3-surveys--position-papers-13)
 - [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
@@ -61,7 +61,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ---
 
-## 1. Production Harnesses, SDKs & Frameworks (28)
+## 1. Production Harnesses, SDKs & Frameworks (29)
 
 *These shipped products ARE agent harnesses — the artifact the rest of this list studies. Ordered by year.*
 
@@ -85,6 +85,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Agent QA — TypeScript QA harness for web and mobile | [repo](https://github.com/vostride/agent-qa) | 2026 | Vostride | TypeScript QA harness with natural-language web/mobile tests, persistent test memory, selector self-healing, failure evidence, and MCP access. Source-available (FSL-1.1-ALv2), ~828 stars. |
 | AxisAgentic — extensible runtime & trajectory-collection framework for long-horizon agents | [repo](https://github.com/XYZ-AI-Lab/AxisAgentic) | 2026 | XYZ AI Lab (xyz-lab.ai) | Extensible runtime and trajectory-collection framework for long-horizon agents with multi-turn tool orchestration and context budgeting. Apache-2.0, ~974 stars. |
 | Bello — multi-agent CLI harness for Codex, Claude Code and API models | [repo](https://github.com/Makson179/Bello) | 2026 | Makson179 | Python CLI that runs a coding task through a coder plus optional runtime supervisor, completion reviewer, adversary, and local log distiller (fine-tuned ModernBERT on CPU); coder, supervisor, reviewer and adversary each use their own model from Codex / Claude Code subscriptions or API providers. MIT, ~452 stars. |
+| CADground | [repo](https://github.com/flatlogic/cadground) | 2026 | Optelos / Flatlogic | Open-source 3D agent harness: a persistent scan workspace with a virtual drone, MCP tools for visual inspection and measurements, and editable CAD geometry checked against the scan. GPL-3.0-only. |
 | dots — OpenAI's always-on personal agent (cloud workspaces, proactive research loop) | [site](https://openai.com/index/introducing-dots/) | 2026 | OpenAI | OpenAI's launch of Dots (Dev Day, 2026-09-29): always-on personal agents where each dot runs continuously in its own protected cloud workspace. |
 | FrontierAgent — Apodex agent runtime, TUI & evaluation suite | [repo](https://github.com/ApodexAI/FrontierAgent) | 2026 | ApodexAI (apodex.ai) | Open-source agent runtime, native terminal TUI, and evaluation suite with stateful ReAct and Agent Team modes. Apache-2.0, ~5.5k stars. |
 | fx — tiny, open, embeddable, native coding agent in Zig | [repo](https://github.com/vercel-labs/fx) | 2026 | Vercel (vercel-labs) | Tiny open-source coding-agent CLI written in Zig: a model-agnostic, Unix-like native binary. Apache-2.0, ~4.1k stars. |
@@ -328,7 +329,7 @@ This repository already files arXiv documents whose titles or venues say “Tech
 
 ### Production / vendor documentation (1)
 
-*Same columns as [§1](#1-production-harnesses-sdks--frameworks-28). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
+*Same columns as [§1](#1-production-harnesses-sdks--frameworks-29). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
 
 | Name | URL | Year | Org | What it is |
 |------|-----|------|-----|------------|
