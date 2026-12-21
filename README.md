@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 229 papers · 72 production harnesses / essays / talks · last updated 2026-11-30**
+**Total: 230 papers · 72 production harnesses / essays / talks · last updated 2026-11-30**
 
 ## What is an agent harness?
 
@@ -35,7 +35,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
 | The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-34) |
 | Recursive self-improvement (agent, harness, or target system) | [§8](#8-harness-for-rsi) |
-| Memory & context management | [§9](#9-memory-augmented-agents-19) |
+| Memory & context management | [§9](#9-memory-augmented-agents-20) |
 | Multi-agent orchestration | [§10](#10-multi-agent-systems-15) |
 | Domain harnesses (code/SWE, web/GUI) | [§11](#11-code--swe-agents-15) · [§12](#12-web-gui--computer-use-agents-23) |
 | Evaluation & stress-testing | [§13](#13-benchmarks--evaluation-23) |
@@ -51,7 +51,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 - [6. The Agent Harness & Scaffold](#6-the-agent-harness--scaffold-33)
 - [7. Planning, Search & Self-Improvement Loops](#7-planning-search--self-improvement-loops-10)
 - [8. Harness for RSI](#8-harness-for-rsi)
-- [9. Memory-Augmented Agents](#9-memory-augmented-agents-19)
+- [9. Memory-Augmented Agents](#9-memory-augmented-agents-20)
 - [10. Multi-Agent Systems](#10-multi-agent-systems-15)
 - [11. Code & SWE Agents](#11-code--swe-agents-15)
 - [12. Web, GUI & Computer-Use Agents](#12-web-gui--computer-use-agents-23)
@@ -350,7 +350,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 - Adjacent papers already listed, not duplicated as rows here: Voyager and HASP ([§6](#6-the-agent-harness--scaffold-33)); *What Does a Harness Repair?* ([§6](#6-the-agent-harness--scaffold-33); current arXiv title has been updated in [v4](https://arxiv.org/abs/2610.05533)); HEAR ([§6](#6-the-agent-harness--scaffold-33), harness–engine serving interface, not an RSI method); Harness-of-Harness ([§11](#11-code--swe-agents-15)); Training Agents to Evolve with Their Harness (TaoLive technical report, [§6](#6-the-agent-harness--scaffold-33)) and VACE ([§14](#14-reasoning-models--test-time-scaling-for-agents-33)) for harness-aware / co-evolutionary training.
 - Official project pages named by papers, used in provenance but not substituted for a missing official method repo: [RRSI](https://regularized-rsi.com/), [EvoHarnessBench](https://mas-orchestra.salesforceresearch.ai/evoharness/), [ADAS](https://www.shengranhu.com/ADAS/), [CUDA Agent](https://cuda-agent.github.io/), [HarnessX](https://darwin-agent.github.io/HarnessX/), [Meta-Harness](https://yoonholee.com/meta-harness/).
 
-## 9. Memory-Augmented Agents (19)
+## 9. Memory-Augmented Agents (20)
 
 *Memory and context management — how a harness carries state across turns and sessions.*
 
@@ -371,6 +371,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 | Ground Truth First: A Longitudinal Evaluation Instrument for Agent Memory, and the Tenure Crossover in Memory-Architecture Rankings | [2607.21962](https://arxiv.org/abs/2607.21962) | [GitHub](https://github.com/veracium-ai/Veracium) | 2026 | arXiv (preprint) | agent memory, benchmark, evaluation methodology, longitudinal |
 | LeanMem: Simple and Efficient Long-Term Memory for LLM Agents | [2608.03463](https://arxiv.org/abs/2608.03463) | / | 2026 | arXiv (preprint) | long-term memory, memory architecture, efficiency, conversational QA |
 | Learn Now, Use Next, Trust Later: Prequential Test-Time Learning for LLM Agents | [2609.35911](https://arxiv.org/abs/2609.35911) | / | 2026 | arXiv (preprint) | agent memory architecture, test-time learning, experience reuse, non-parametric harness |
+| Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents | [2612.07857](https://arxiv.org/abs/2612.07857) | [GitHub](https://github.com/yagobski/EvoPrivacy) | 2026 | arXiv (preprint) | memory scoping, information-flow control, self-evolving agents, privacy |
 | MemFold: Learning Compact Soft Memory for Long-Context Personalization via On-Policy Optimization | [2609.36435](https://arxiv.org/abs/2609.36435) | [GitHub](https://github.com/Johnny221B/memfold) | 2026 | arXiv (preprint) | soft memory, memory architecture, on-policy training, personalization |
 | PM-Bench: Evaluating Prospective Memory in LLM Agents | [2607.12385](https://arxiv.org/abs/2607.12385) | [GitHub](https://github.com/genglinliu/PMBench) | 2026 | COLM 2026 | memory benchmark, prospective memory, agent scaffolds, evaluation |
 | Self-Designed Evaluators and Warm Memory for Long-Horizon Agents | [2609.33717](https://arxiv.org/abs/2609.33717) | / | 2026 | arXiv (preprint) | agent memory architecture, self-designed evaluators, retry loop, label-free self-improvement |
