@@ -275,7 +275,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 Three lineages appear in the papers: (1) self-improving coding / agent systems that rewrite their own agent or scaffold (ADAS, Gödel Agent, SICA, Darwin Godel Machine, HGM, Live-SWE-agent); (2) self-improving harnesses around a usually frozen backbone (RRSI, Meta-Harness, TTHE, AHE, HarnessX, VERSE, and related §6 work); (3) harnesses that supervise RSI of a *target system* (InfraRSI for training infra; KernelEvolve, CUDA Agent, daVinci-kernel, and robust-kbench for kernels). RSI-Env is an environment in which model weights and the harness may be improved together.
 
-### Papers (29)
+### Papers (30)
 
 *Research papers in which a harness or RSI loop is a first-class contribution. Sorted by year then title.*
 
@@ -291,6 +291,7 @@ Three lineages appear in the papers: (1) self-improving coding / agent systems t
 | Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly? | [2511.13646](https://arxiv.org/abs/2511.13646) | [GitHub](https://github.com/OpenAutoCoder/live-swe-agent) | 2025 | arXiv (preprint) | live scaffold evolution, self-improving SWE agent, test-time self-modification, SWE-bench |
 | Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization | [2509.14279](https://arxiv.org/abs/2509.14279) | [GitHub](https://github.com/SakanaAI/robust-kbench) | 2025 | arXiv (preprint) | agentic CUDA, robust kernel benchmark, verification, KernelBench loopholes |
 | Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses | [2604.25850](https://arxiv.org/abs/2604.25850) | [GitHub](https://github.com/china-qijizhifeng/agentic-harness-engineering) | 2026 | arXiv (preprint) | harness evolution, observability, falsifiable edit contracts, coding-agent harness |
+| AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation | [2609.35530](https://arxiv.org/abs/2609.35530) | [GitHub](https://github.com/KuOnoda/AutoRef) | 2026 | ICLR 2027 (arXiv preprint Sep 2026) | harness optimization, coding-agent proposer, beam search, held-out selection, frozen models, multi-reference image generation |
 | Causal Improvement Graph for Agentic Harness Optimization | [2610.05039](https://arxiv.org/abs/2610.05039) | / | 2026 | arXiv (preprint) | harness optimization, meta-harness, agentic runtime, graph-governed search loop, also-§6 |
 | CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation | [2602.24286](https://arxiv.org/abs/2602.24286) | [GitHub](https://github.com/BytedTsinghua-SIA/CUDA-Agent) | 2026 | arXiv (preprint) | agentic RL, CUDA kernels, skill-augmented environment, execution-based reward |
 | daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization | [2606.16497](https://arxiv.org/abs/2606.16497) | [GitHub](https://github.com/GAIR-NLP/daVinci-kernel) | 2026 | arXiv (preprint) | agentic RL, evolving skill library, CUDA/Triton kernels, execution-based verification |
