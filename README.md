@@ -2,7 +2,7 @@
 
 A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction for understanding the current frontier of LLM agents.
 
-**Total: 235 papers · 74 production harnesses / essays / talks · last updated 2026-12-23**
+**Total: 235 papers · 75 production harnesses / essays / talks · last updated 2026-12-23**
 
 ## What is an agent harness?
 
@@ -29,7 +29,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 | Harness component | Where |
 |---|---|
-| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-30) |
+| Production harnesses — Claude Code, Codex, Cursor, … *are* harnesses | [§1](#1-production-harnesses-sdks--frameworks-31) |
 | Influential essays, blogs & talks | [§2](#2-influential-essays-blogs--talks-44) |
 | The agent loop (core execution + control flow) | [§4](#4-foundations-of-the-agent-loop-20222023-11) · [§7](#7-planning-search--self-improvement-loops-11) |
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
@@ -43,7 +43,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ## Table of Contents
 
-- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-30)
+- [1. Production Harnesses, SDKs & Frameworks](#1-production-harnesses-sdks--frameworks-31)
 - [2. Influential Essays, Blogs & Talks](#2-influential-essays-blogs--talks-44)
 - [3. Surveys & Position Papers](#3-surveys--position-papers-13)
 - [4. Foundations of the Agent Loop (2022–2023)](#4-foundations-of-the-agent-loop-20222023-11)
@@ -61,7 +61,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 
 ---
 
-## 1. Production Harnesses, SDKs & Frameworks (30)
+## 1. Production Harnesses, SDKs & Frameworks (31)
 
 *These shipped products ARE agent harnesses — the artifact the rest of this list studies. Ordered by year.*
 
@@ -95,6 +95,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Orkas | [repo](https://github.com/Orkas-AI/Orkas) | 2026 | Orkas-AI | Open-source, local-first desktop AI team; Commander coordinates specialists, tools, project context, memory and skills for code and other deliverables. Supports configured providers and local coding agents; managed models are available in the packaged app. MIT, ~8.1k stars. |
 | qm — multiplayer agent harness for work (Slack + web) | [repo](https://github.com/yc-software/qm) | 2026 | Y Combinator (yc-software) | Open-source multiplayer agent harness for teams: a headless core running pluggable agent loops across Slack and web. MIT, ~16k stars. |
 | RocketRide — open source AI meta-harness | [repo](https://github.com/rocketride-org/rocketride-server) · [site](https://rocketride.ai/) | 2026 | RocketRide (rocketride-org) | Open source AI meta-harness with a C++ runtime for building, testing and running AI agents and MCP tools in production with any model: its own agent plus CrewAI, LangChain, LlamaIndex and Deep Agents agent nodes, Python and TypeScript SDKs, a CLI and a built-in MCP server. MIT, ~19.8k stars. |
+| Superagent — desktop app that runs Claude Code, Codex and Antigravity agents in parallel | [repo](https://github.com/pungme/superagent-desktop) · [site](https://superagent.computer/) | 2026 | pungme | Desktop app (macOS; Windows in beta) that runs Claude Code, Codex and Antigravity CLI sessions in parallel, each in its own git worktree, with a Conductor chat that splits a job across them and a built-in browser the agents drive to check their work. MIT, ~41 stars. |
 | Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
 | ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). Apache-2.0, ~9k stars. |
 
@@ -333,7 +334,7 @@ This repository already files arXiv documents whose titles or venues say “Tech
 
 ### Production / vendor documentation (1)
 
-*Same columns as [§1](#1-production-harnesses-sdks--frameworks-30). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
+*Same columns as [§1](#1-production-harnesses-sdks--frameworks-31). These are product or vendor pages, not papers. INT21 is included here as on-topic vendor context for independent inference-engine RSI; it is **not** proposed for §1 unless it separately meets that section’s influence bar, and it is **not** counted in the paper total.*
 
 | Name | URL | Year | Org | What it is |
 |------|-----|------|-----|------------|
