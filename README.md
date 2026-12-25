@@ -35,7 +35,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | Tools & function calling | [§5](#5-tool-use--function-calling-19) |
 | The harness as a research object (scaffold, runtime, agent-computer interface) | [§6](#6-the-agent-harness--scaffold-35) |
 | Recursive self-improvement (agent, harness, or target system) | [§8](#8-harness-for-rsi) |
-| Memory & context management | [§9](#9-memory-augmented-agents-20) |
+| Memory & context management | [§9](#9-memory-augmented-agents-21) |
 | Multi-agent orchestration | [§10](#10-multi-agent-systems-16) |
 | Domain harnesses (code/SWE, web/GUI) | [§11](#11-code--swe-agents-15) · [§12](#12-web-gui--computer-use-agents-23) |
 | Evaluation & stress-testing | [§13](#13-benchmarks--evaluation-23) |
@@ -355,7 +355,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 - Adjacent papers already listed, not duplicated as rows here: Voyager and HASP ([§6](#6-the-agent-harness--scaffold-35)); *What Does a Harness Repair?* ([§6](#6-the-agent-harness--scaffold-35); current arXiv title has been updated in [v4](https://arxiv.org/abs/2610.05533)); HEAR ([§6](#6-the-agent-harness--scaffold-35), harness–engine serving interface, not an RSI method); Harness-of-Harness ([§11](#11-code--swe-agents-15)); Training Agents to Evolve with Their Harness (TaoLive technical report, [§6](#6-the-agent-harness--scaffold-35)) and VACE ([§14](#14-reasoning-models--test-time-scaling-for-agents-33)) for harness-aware / co-evolutionary training.
 - Official project pages named by papers, used in provenance but not substituted for a missing official method repo: [RRSI](https://regularized-rsi.com/), [EvoHarnessBench](https://mas-orchestra.salesforceresearch.ai/evoharness/), [ADAS](https://www.shengranhu.com/ADAS/), [CUDA Agent](https://cuda-agent.github.io/), [HarnessX](https://darwin-agent.github.io/HarnessX/), [Meta-Harness](https://yoonholee.com/meta-harness/).
 
-## 9. Memory-Augmented Agents (20)
+## 9. Memory-Augmented Agents (21)
 
 *Memory and context management — how a harness carries state across turns and sessions.*
 
@@ -381,6 +381,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 | PM-Bench: Evaluating Prospective Memory in LLM Agents | [2607.12385](https://arxiv.org/abs/2607.12385) | [GitHub](https://github.com/genglinliu/PMBench) | 2026 | COLM 2026 | memory benchmark, prospective memory, agent scaffolds, evaluation |
 | Self-Designed Evaluators and Warm Memory for Long-Horizon Agents | [2609.33717](https://arxiv.org/abs/2609.33717) | / | 2026 | arXiv (preprint) | agent memory architecture, self-designed evaluators, retry loop, label-free self-improvement |
 | When Should Agents Check External State? Budgeting Observations for Stored Intentions | [2609.37125](https://arxiv.org/abs/2609.37125) | / | 2026 | arXiv (preprint) | memory architecture, prospective memory, observation budgeting, harness policy |
+| ClickHouse Loom: self-hosted context plane for coding agents with code-linked memory and staleness detection | / | [GitHub](https://github.com/ClickHouse/loom) | 2026 | Open-source server (software; Apache-2.0) | agent memory, code index, staleness detection, Streamable HTTP MCP, multi-agent |
 
 ## 10. Multi-Agent Systems (16)
 
