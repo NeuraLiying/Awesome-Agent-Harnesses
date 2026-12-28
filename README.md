@@ -97,6 +97,7 @@ The agent loop is therefore a *component* of the harness — its core execution 
 | RocketRide — open source AI meta-harness | [repo](https://github.com/rocketride-org/rocketride-server) · [site](https://rocketride.ai/) | 2026 | RocketRide (rocketride-org) | Open source AI meta-harness with a C++ runtime for building, testing and running AI agents and MCP tools in production with any model: its own agent plus CrewAI, LangChain, LlamaIndex and Deep Agents agent nodes, Python and TypeScript SDKs, a CLI and a built-in MCP server. MIT, ~19.8k stars. |
 | Trail-Code (formerly Graft) — open-source context layer for coding agents | [repo](https://github.com/trailhq/Trail-Code) | 2026 | Trail (trailhq) | Open-source shared memory and context layer for coding agents (Claude Code, Cursor, Codex): builds a per-repo code and team-decision map. MIT, ~11.5k stars. |
 | ZCode — Z.ai's coding agent harness (desktop, web & terminal) | [repo](https://github.com/zai-org/ZCode) | 2026 | Z.ai (Zhipu AI) | Open-source monorepo of Z.ai's production coding agent harness: Electron desktop, web, and terminal (TUI/CLI). Apache-2.0, ~9k stars. |
+| alookai/alook — multiplayer workspace for local agent harnesses | [repo](https://github.com/alookai/alook) · [site](https://alook.ai) | 2026 | Alook (Memodb) | Open-source (Apache-2.0) multiplayer IM and daemon bridging local Claude Code, Codex, OpenCode, and Cursor harnesses into shared human-agent rooms. |
 
 ## 2. Influential Essays, Blogs & Talks (44)
 
