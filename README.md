@@ -381,6 +381,7 @@ Infrathon is a long-horizon *benchmark* for infrastructure-optimization agents, 
 | PM-Bench: Evaluating Prospective Memory in LLM Agents | [2607.12385](https://arxiv.org/abs/2607.12385) | [GitHub](https://github.com/genglinliu/PMBench) | 2026 | COLM 2026 | memory benchmark, prospective memory, agent scaffolds, evaluation |
 | Self-Designed Evaluators and Warm Memory for Long-Horizon Agents | [2609.33717](https://arxiv.org/abs/2609.33717) | / | 2026 | arXiv (preprint) | agent memory architecture, self-designed evaluators, retry loop, label-free self-improvement |
 | When Should Agents Check External State? Budgeting Observations for Stored Intentions | [2609.37125](https://arxiv.org/abs/2609.37125) | / | 2026 | arXiv (preprint) | memory architecture, prospective memory, observation budgeting, harness policy |
+| Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | [2611.10439](https://arxiv.org/abs/2611.10439) | / | 2026 | arXiv (preprint) | memory scoping, multi-user, multi-agent, privacy |
 
 ## 10. Multi-Agent Systems (16)
 
